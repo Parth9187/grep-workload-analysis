@@ -1,4 +1,4 @@
-# `grep` coverage in coding agent traces
+# Experiment: `grep` coverage in coding agent traces
 
 Can a two-option limit plus a few common combinations match nearly as many `grep` calls as [Caruca’s four-option limit](https://arxiv.org/pdf/2510.14279)?
 
