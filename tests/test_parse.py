@@ -120,6 +120,31 @@ grep ok"""
         self.assertIsNone(call.strict)
         self.assertEqual(call.visible, ("--include",))
 
+    def test_possibly_empty_attached_value(self):
+        for flag in ("-e", "-if", "-A"):
+            with self.subTest(flag=flag):
+                call = self.one(f'grep {flag}"$value" -in file')
+                self.assertIsNone(call.strict)
+                self.assertIn("empty", call.exclusion_reason)
+                self.assertEqual(call.visible, normalize_options([flag + "3", "-in", "file"]))
+
+    def test_unambiguous_dynamic_value_boundaries(self):
+        for value in ('-e "$p"', '--regexp="$p"', '-eprefix"$p"', '-e"$p"suffix'):
+            with self.subTest(value=value):
+                self.assertEqual(self.one(f"grep {value} -in file").strict, ("-e", "-i", "-n"))
+
+    def test_quoted_braces(self):
+        for pattern in ("'a{1,3}'", '"a{1,3}"', r'a\{1,3\}', 'a{1","3}'):
+            with self.subTest(pattern=pattern):
+                self.assertEqual(self.one(f"grep --regexp={pattern} file").strict, ("-e",))
+
+    def test_active_braces(self):
+        for pattern in ('a{1,3}', 'a{1..3}', 'a{1,"3"}'):
+            with self.subTest(pattern=pattern):
+                call = self.one(f"grep --regexp={pattern} file")
+                self.assertIsNone(call.strict)
+                self.assertEqual(call.visible, ("-e",))
+
     def test_dynamic_after_delimiter(self):
         self.assertEqual(self.one('grep -n -- "$pat" $files').strict, ("-n",))
 

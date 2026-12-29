@@ -57,6 +57,29 @@ class _Word:
     prefix: str
     dynamic: bool = False
     multiple: bool = False
+    literal_after_expansion: bool = False
+
+
+def _has_brace_list(node: Node) -> bool:
+    """Look for unescaped { ... , ... } in unquoted word fragments only."""
+    depth = 0
+    comma = False
+    for child in node.named_children:
+        if child.type != "word":
+            continue
+        chars = iter(child.text.decode())
+        for char in chars:
+            if char == "\\":
+                next(chars, None)
+            elif char == "{":
+                depth += 1
+            elif depth and char == ",":
+                comma = True
+            elif depth and char == "}":
+                if comma:
+                    return True
+                depth -= 1
+    return False
 
 
 def _word(node: Node, quoted: bool = False) -> _Word:
@@ -66,16 +89,19 @@ def _word(node: Node, quoted: bool = False) -> _Word:
         return _Word(text[1:-1])
     if node.type in {"string", "concatenation", "command_name"}:
         prefix = ""
-        dynamic = multiple = False
+        dynamic = multiple = literal_after_expansion = False
         for child in node.named_children:
             part = _word(child, quoted or node.type == "string")
             if not dynamic:
                 prefix += part.prefix
+            elif part.prefix:
+                literal_after_expansion = True
+            literal_after_expansion |= part.literal_after_expansion
             dynamic |= part.dynamic
             multiple |= part.multiple
-        if node.type == "concatenation" and "{" in text and "," in text and "}" in text:
+        if node.type == "concatenation" and not quoted and _has_brace_list(node):
             return _Word(prefix.partition("{")[0], True, True)
-        return _Word(prefix, dynamic, multiple)
+        return _Word(prefix, dynamic, multiple, literal_after_expansion)
     if node.type not in {"word", "number", "string_content"}:
         # Even double quotes cannot force "$@" or "${array[@]}" to one word.
         many = not quoted or text in {"$@", "${@}"} or "[@]" in text
@@ -168,8 +194,12 @@ def normalize_options(arguments: list[str | _Word], *, strict: bool = True) -> O
                 raise ValueError(f"unknown option {option}")
             options.append(option)
             if option in _REQUIRED:
-                if position == len(token) - 1 and not word.dynamic:
-                    pending = option
+                if position == len(token) - 1:
+                    if not word.dynamic:
+                        pending = option
+                    elif strict and not word.literal_after_expansion:
+                        # An empty expansion leaves the next argument as the value.
+                        raise ValueError(f"attached value for {option} may be empty")
                 else:
                     _check_value(option, _Word(token[position + 1:], word.dynamic))
                 break
