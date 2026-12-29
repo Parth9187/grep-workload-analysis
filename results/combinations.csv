@@ -1,0 +1,1779 @@
+mode,workload,repo,options,frequency
+strict,agent,astropy__astropy,"[""-n"", ""-r""]",23
+strict,agent,astropy__astropy,"[""-n""]",21
+strict,agent,astropy__astropy,"[""-v""]",8
+strict,agent,astropy__astropy,"[""-i""]",7
+strict,agent,astropy__astropy,"[""-E""]",4
+strict,agent,astropy__astropy,[],3
+strict,agent,astropy__astropy,"[""--include"", ""-n"", ""-r""]",3
+strict,agent,astropy__astropy,"[""-A"", ""-n""]",2
+strict,agent,astropy__astropy,"[""-l"", ""-n"", ""-r""]",2
+strict,agent,astropy__astropy,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+strict,agent,astropy__astropy,"[""-A""]",1
+strict,agent,astropy__astropy,"[""-c""]",1
+strict,agent,astropy__astropy,"[""-i"", ""-v""]",1
+strict,agent,django__django,"[""-n""]",34
+strict,agent,django__django,"[""-E""]",19
+strict,agent,django__django,"[""-i""]",16
+strict,agent,django__django,"[""-n"", ""-r""]",15
+strict,agent,django__django,[],5
+strict,agent,django__django,"[""-E"", ""-o""]",5
+strict,agent,django__django,"[""-v""]",3
+strict,agent,django__django,"[""--include"", ""-n"", ""-r""]",2
+strict,agent,django__django,"[""-A""]",2
+strict,agent,django__django,"[""-A"", ""-B""]",2
+strict,agent,django__django,"[""-c""]",2
+strict,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+strict,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+strict,agent,django__django,"[""-E"", ""-i""]",1
+strict,agent,django__django,"[""-i"", ""-v""]",1
+strict,agent,matplotlib__matplotlib,"[""-n""]",72
+strict,agent,matplotlib__matplotlib,"[""-A"", ""-n""]",23
+strict,agent,matplotlib__matplotlib,"[""-n"", ""-r""]",22
+strict,agent,matplotlib__matplotlib,"[""-i""]",17
+strict,agent,matplotlib__matplotlib,"[""-E""]",16
+strict,agent,matplotlib__matplotlib,"[""-E"", ""-i""]",2
+strict,agent,matplotlib__matplotlib,[],1
+strict,agent,matplotlib__matplotlib,"[""--include"", ""-n"", ""-r""]",1
+strict,agent,matplotlib__matplotlib,"[""-A""]",1
+strict,agent,matplotlib__matplotlib,"[""-A"", ""-B""]",1
+strict,agent,matplotlib__matplotlib,"[""-A"", ""-E""]",1
+strict,agent,matplotlib__matplotlib,"[""-i"", ""-v""]",1
+strict,agent,matplotlib__matplotlib,"[""-l"", ""-n"", ""-r""]",1
+strict,agent,matplotlib__matplotlib,"[""-v""]",1
+strict,agent,mwaskom__seaborn,"[""-n""]",16
+strict,agent,mwaskom__seaborn,"[""-n"", ""-r""]",7
+strict,agent,mwaskom__seaborn,"[""-i""]",2
+strict,agent,mwaskom__seaborn,"[""-c""]",1
+strict,agent,mwaskom__seaborn,"[""-v""]",1
+strict,agent,pallets__flask,"[""-n""]",7
+strict,agent,pallets__flask,"[""--include"", ""-n"", ""-r""]",1
+strict,agent,pallets__flask,"[""-i""]",1
+strict,agent,pallets__flask,"[""-n"", ""-r""]",1
+strict,agent,psf__requests,"[""-n""]",18
+strict,agent,psf__requests,"[""-n"", ""-r""]",11
+strict,agent,psf__requests,"[""-v""]",11
+strict,agent,psf__requests,"[""--include"", ""-n"", ""-r""]",4
+strict,agent,psf__requests,"[""-E""]",4
+strict,agent,psf__requests,"[""-i""]",4
+strict,agent,psf__requests,[],3
+strict,agent,psf__requests,"[""-A"", ""-n""]",2
+strict,agent,psf__requests,"[""-E"", ""-i""]",2
+strict,agent,psf__requests,"[""-A"", ""-B""]",1
+strict,agent,psf__requests,"[""-c""]",1
+strict,agent,pydata__xarray,"[""-n""]",21
+strict,agent,pydata__xarray,"[""-n"", ""-r""]",17
+strict,agent,pydata__xarray,"[""-v""]",10
+strict,agent,pydata__xarray,"[""--include"", ""-n"", ""-r""]",6
+strict,agent,pydata__xarray,[],2
+strict,agent,pydata__xarray,"[""-i""]",2
+strict,agent,pydata__xarray,"[""-A"", ""-n""]",1
+strict,agent,pydata__xarray,"[""-E""]",1
+strict,agent,pydata__xarray,"[""-c""]",1
+strict,agent,pydata__xarray,"[""-i"", ""-v""]",1
+strict,agent,pylint-dev__pylint,"[""-n""]",55
+strict,agent,pylint-dev__pylint,"[""-n"", ""-r""]",41
+strict,agent,pylint-dev__pylint,"[""-E""]",24
+strict,agent,pylint-dev__pylint,"[""-i""]",14
+strict,agent,pylint-dev__pylint,"[""--include"", ""-n"", ""-r""]",11
+strict,agent,pylint-dev__pylint,"[""-v""]",9
+strict,agent,pylint-dev__pylint,"[""-c""]",4
+strict,agent,pylint-dev__pylint,"[""-l"", ""-n"", ""-r""]",4
+strict,agent,pylint-dev__pylint,[],3
+strict,agent,pylint-dev__pylint,"[""-A""]",3
+strict,agent,pylint-dev__pylint,"[""-i"", ""-n""]",2
+strict,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+strict,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+strict,agent,pylint-dev__pylint,"[""-A"", ""-n""]",1
+strict,agent,pylint-dev__pylint,"[""-E"", ""-i""]",1
+strict,agent,pylint-dev__pylint,"[""-i"", ""-n"", ""-r""]",1
+strict,agent,pytest-dev__pytest,"[""-n""]",26
+strict,agent,pytest-dev__pytest,"[""-n"", ""-r""]",24
+strict,agent,pytest-dev__pytest,"[""-i""]",11
+strict,agent,pytest-dev__pytest,"[""-E""]",6
+strict,agent,pytest-dev__pytest,[],3
+strict,agent,pytest-dev__pytest,"[""-v""]",3
+strict,agent,pytest-dev__pytest,"[""-A""]",2
+strict,agent,pytest-dev__pytest,"[""-c""]",2
+strict,agent,pytest-dev__pytest,"[""--include"", ""-n"", ""-r""]",1
+strict,agent,pytest-dev__pytest,"[""-A"", ""-B"", ""-n""]",1
+strict,agent,pytest-dev__pytest,"[""-A"", ""-n""]",1
+strict,agent,pytest-dev__pytest,"[""-E"", ""-i""]",1
+strict,agent,pytest-dev__pytest,"[""-l"", ""-n"", ""-r""]",1
+strict,agent,pytest-dev__pytest,"[""-l"", ""-r""]",1
+strict,agent,scikit-learn__scikit-learn,"[""-n""]",45
+strict,agent,scikit-learn__scikit-learn,"[""-E""]",8
+strict,agent,scikit-learn__scikit-learn,"[""-n"", ""-r""]",8
+strict,agent,scikit-learn__scikit-learn,"[""-v""]",5
+strict,agent,scikit-learn__scikit-learn,[],3
+strict,agent,scikit-learn__scikit-learn,"[""-i""]",3
+strict,agent,scikit-learn__scikit-learn,"[""--include"", ""-l"", ""-r""]",1
+strict,agent,scikit-learn__scikit-learn,"[""--include"", ""-n"", ""-r""]",1
+strict,agent,scikit-learn__scikit-learn,"[""-B"", ""-i""]",1
+strict,agent,scikit-learn__scikit-learn,"[""-E"", ""-i""]",1
+strict,agent,scikit-learn__scikit-learn,"[""-i"", ""-v""]",1
+strict,agent,sphinx-doc__sphinx,"[""-n"", ""-r""]",73
+strict,agent,sphinx-doc__sphinx,"[""-n""]",57
+strict,agent,sphinx-doc__sphinx,"[""-i""]",53
+strict,agent,sphinx-doc__sphinx,"[""-o""]",47
+strict,agent,sphinx-doc__sphinx,[],17
+strict,agent,sphinx-doc__sphinx,"[""-v""]",9
+strict,agent,sphinx-doc__sphinx,"[""-A""]",7
+strict,agent,sphinx-doc__sphinx,"[""-l"", ""-n"", ""-r""]",5
+strict,agent,sphinx-doc__sphinx,"[""--include"", ""-n"", ""-r""]",4
+strict,agent,sphinx-doc__sphinx,"[""-E""]",4
+strict,agent,sphinx-doc__sphinx,"[""-E"", ""-i""]",4
+strict,agent,sphinx-doc__sphinx,"[""-c""]",4
+strict,agent,sphinx-doc__sphinx,"[""-i"", ""-n""]",2
+strict,agent,sphinx-doc__sphinx,"[""-i"", ""-n"", ""-r""]",2
+strict,agent,sphinx-doc__sphinx,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+strict,agent,sphinx-doc__sphinx,"[""-A"", ""-B""]",1
+strict,agent,sphinx-doc__sphinx,"[""-A"", ""-i""]",1
+strict,agent,sphinx-doc__sphinx,"[""-c"", ""-i""]",1
+strict,agent,sympy__sympy,"[""-n""]",37
+strict,agent,sympy__sympy,"[""-v""]",26
+strict,agent,sympy__sympy,"[""-n"", ""-r""]",23
+strict,agent,sympy__sympy,"[""-i""]",10
+strict,agent,sympy__sympy,"[""-E""]",5
+strict,agent,sympy__sympy,[],4
+strict,agent,sympy__sympy,"[""--include"", ""-n"", ""-r""]",4
+strict,agent,sympy__sympy,"[""-A""]",3
+strict,agent,sympy__sympy,"[""-A"", ""-n""]",3
+strict,agent,sympy__sympy,"[""-i"", ""-v""]",2
+strict,agent,sympy__sympy,"[""-A"", ""-B""]",1
+strict,agent,sympy__sympy,"[""-A"", ""-i""]",1
+strict,agent,sympy__sympy,"[""-B""]",1
+strict,agent,sympy__sympy,"[""-c""]",1
+strict,agent,sympy__sympy,"[""-i"", ""-n""]",1
+strict,agent,sympy__sympy,"[""-l"", ""-n"", ""-r""]",1
+strict,agent,ALL,"[""-n""]",409
+strict,agent,ALL,"[""-n"", ""-r""]",265
+strict,agent,ALL,"[""-i""]",140
+strict,agent,ALL,"[""-E""]",91
+strict,agent,ALL,"[""-v""]",86
+strict,agent,ALL,"[""-o""]",47
+strict,agent,ALL,[],44
+strict,agent,ALL,"[""--include"", ""-n"", ""-r""]",38
+strict,agent,ALL,"[""-A"", ""-n""]",33
+strict,agent,ALL,"[""-A""]",19
+strict,agent,ALL,"[""-c""]",17
+strict,agent,ALL,"[""-l"", ""-n"", ""-r""]",14
+strict,agent,ALL,"[""-E"", ""-i""]",12
+strict,agent,ALL,"[""-i"", ""-v""]",7
+strict,agent,ALL,"[""-A"", ""-B""]",6
+strict,agent,ALL,"[""-E"", ""-o""]",5
+strict,agent,ALL,"[""-i"", ""-n""]",5
+strict,agent,ALL,"[""-i"", ""-n"", ""-r""]",3
+strict,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r""]",2
+strict,agent,ALL,"[""--include"", ""-l"", ""-n"", ""-r""]",2
+strict,agent,ALL,"[""-A"", ""-i""]",2
+strict,agent,ALL,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+strict,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+strict,agent,ALL,"[""--include"", ""-l"", ""-r""]",1
+strict,agent,ALL,"[""-A"", ""-B"", ""-n""]",1
+strict,agent,ALL,"[""-A"", ""-E""]",1
+strict,agent,ALL,"[""-B""]",1
+strict,agent,ALL,"[""-B"", ""-i""]",1
+strict,agent,ALL,"[""-c"", ""-i""]",1
+strict,agent,ALL,"[""-l"", ""-r""]",1
+strict,script,GameServerManagers/LinuxGSM,[],122
+strict,script,GameServerManagers/LinuxGSM,"[""-v""]",90
+strict,script,GameServerManagers/LinuxGSM,"[""-e"", ""-o""]",8
+strict,script,GameServerManagers/LinuxGSM,"[""-E"", ""-o""]",6
+strict,script,GameServerManagers/LinuxGSM,"[""-P"", ""-o""]",3
+strict,script,GameServerManagers/LinuxGSM,"[""-o""]",3
+strict,script,GameServerManagers/LinuxGSM,"[""-P"", ""-q""]",2
+strict,script,GameServerManagers/LinuxGSM,"[""-m""]",2
+strict,script,GameServerManagers/LinuxGSM,"[""-E""]",1
+strict,script,GameServerManagers/LinuxGSM,"[""-E"", ""-c"", ""-x""]",1
+strict,script,GameServerManagers/LinuxGSM,"[""-E"", ""-i""]",1
+strict,script,GameServerManagers/LinuxGSM,"[""-E"", ""-q""]",1
+strict,script,GameServerManagers/LinuxGSM,"[""-E"", ""-v""]",1
+strict,script,GameServerManagers/LinuxGSM,"[""-F""]",1
+strict,script,GameServerManagers/LinuxGSM,"[""-c"", ""-v""]",1
+strict,script,GameServerManagers/LinuxGSM,"[""-q""]",1
+strict,script,RetroPie/RetroPie-Setup,"[""-q""]",22
+strict,script,RetroPie/RetroPie-Setup,[],14
+strict,script,RetroPie/RetroPie-Setup,"[""-P"", ""-o""]",9
+strict,script,RetroPie/RetroPie-Setup,"[""-E"", ""-o""]",8
+strict,script,RetroPie/RetroPie-Setup,"[""-m""]",4
+strict,script,RetroPie/RetroPie-Setup,"[""-o""]",2
+strict,script,RetroPie/RetroPie-Setup,"[""-E"", ""-m""]",1
+strict,script,RetroPie/RetroPie-Setup,"[""-P""]",1
+strict,script,RetroPie/RetroPie-Setup,"[""-P"", ""-i"", ""-o""]",1
+strict,script,RetroPie/RetroPie-Setup,"[""-e"", ""-e""]",1
+strict,script,RetroPie/RetroPie-Setup,"[""-l"", ""-r""]",1
+strict,script,RetroPie/RetroPie-Setup,"[""-v""]",1
+strict,script,dokku/dokku,[],19
+strict,script,dokku/dokku,"[""-q""]",9
+strict,script,dokku/dokku,"[""-E"", ""-i""]",4
+strict,script,dokku/dokku,"[""-E""]",3
+strict,script,dokku/dokku,"[""-e"", ""-q""]",3
+strict,script,dokku/dokku,"[""-c""]",2
+strict,script,dokku/dokku,"[""-A""]",1
+strict,script,dokku/dokku,"[""-e""]",1
+strict,script,openstack/devstack,[],140
+strict,script,openstack/devstack,"[""-q""]",11
+strict,script,openstack/devstack,"[""-v""]",5
+strict,script,openstack/devstack,"[""-E"", ""-o""]",3
+strict,script,openstack/devstack,"[""-P"", ""-o""]",2
+strict,script,openstack/devstack,"[""-c""]",2
+strict,script,openstack/devstack,"[""-e"", ""-e""]",2
+strict,script,openstack/devstack,"[""-E""]",1
+strict,script,openstack/devstack,"[""-q"", ""-w""]",1
+strict,script,rvm/rvm,[],5
+strict,script,rvm/rvm,"[""-E""]",2
+strict,script,rvm/rvm,"[""-v""]",2
+strict,script,rvm/rvm,"[""-E"", ""-o""]",1
+strict,script,rvm/rvm,"[""-e"", ""-h""]",1
+strict,script,ALL,[],300
+strict,script,ALL,"[""-v""]",98
+strict,script,ALL,"[""-q""]",43
+strict,script,ALL,"[""-E"", ""-o""]",18
+strict,script,ALL,"[""-P"", ""-o""]",14
+strict,script,ALL,"[""-e"", ""-o""]",8
+strict,script,ALL,"[""-E""]",7
+strict,script,ALL,"[""-m""]",6
+strict,script,ALL,"[""-E"", ""-i""]",5
+strict,script,ALL,"[""-o""]",5
+strict,script,ALL,"[""-c""]",4
+strict,script,ALL,"[""-e"", ""-e""]",3
+strict,script,ALL,"[""-e"", ""-q""]",3
+strict,script,ALL,"[""-P"", ""-q""]",2
+strict,script,ALL,"[""-A""]",1
+strict,script,ALL,"[""-E"", ""-c"", ""-x""]",1
+strict,script,ALL,"[""-E"", ""-m""]",1
+strict,script,ALL,"[""-E"", ""-q""]",1
+strict,script,ALL,"[""-E"", ""-v""]",1
+strict,script,ALL,"[""-F""]",1
+strict,script,ALL,"[""-P""]",1
+strict,script,ALL,"[""-P"", ""-i"", ""-o""]",1
+strict,script,ALL,"[""-c"", ""-v""]",1
+strict,script,ALL,"[""-e""]",1
+strict,script,ALL,"[""-e"", ""-h""]",1
+strict,script,ALL,"[""-l"", ""-r""]",1
+strict,script,ALL,"[""-q"", ""-w""]",1
+visible,agent,astropy__astropy,"[""-n"", ""-r""]",29
+visible,agent,astropy__astropy,"[""-n""]",22
+visible,agent,astropy__astropy,"[""-v""]",8
+visible,agent,astropy__astropy,"[""-i""]",7
+visible,agent,astropy__astropy,"[""-E""]",4
+visible,agent,astropy__astropy,[],3
+visible,agent,astropy__astropy,"[""--include"", ""-n"", ""-r""]",3
+visible,agent,astropy__astropy,"[""-l"", ""-n"", ""-r""]",3
+visible,agent,astropy__astropy,"[""-A"", ""-n""]",2
+visible,agent,astropy__astropy,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+visible,agent,astropy__astropy,"[""-A""]",1
+visible,agent,astropy__astropy,"[""-c""]",1
+visible,agent,astropy__astropy,"[""-i"", ""-v""]",1
+visible,agent,django__django,"[""-n""]",34
+visible,agent,django__django,"[""-E""]",19
+visible,agent,django__django,"[""-n"", ""-r""]",17
+visible,agent,django__django,"[""-i""]",16
+visible,agent,django__django,[],5
+visible,agent,django__django,"[""-E"", ""-o""]",5
+visible,agent,django__django,"[""-v""]",3
+visible,agent,django__django,"[""--include"", ""-n"", ""-r""]",2
+visible,agent,django__django,"[""-A""]",2
+visible,agent,django__django,"[""-A"", ""-B""]",2
+visible,agent,django__django,"[""-c""]",2
+visible,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+visible,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+visible,agent,django__django,"[""-E"", ""-i""]",1
+visible,agent,django__django,"[""-i"", ""-v""]",1
+visible,agent,matplotlib__matplotlib,"[""-n""]",72
+visible,agent,matplotlib__matplotlib,"[""-A"", ""-n""]",23
+visible,agent,matplotlib__matplotlib,"[""-n"", ""-r""]",23
+visible,agent,matplotlib__matplotlib,"[""-i""]",17
+visible,agent,matplotlib__matplotlib,"[""-E""]",16
+visible,agent,matplotlib__matplotlib,"[""-E"", ""-i""]",2
+visible,agent,matplotlib__matplotlib,[],1
+visible,agent,matplotlib__matplotlib,"[""--include"", ""-n"", ""-r""]",1
+visible,agent,matplotlib__matplotlib,"[""-A""]",1
+visible,agent,matplotlib__matplotlib,"[""-A"", ""-B""]",1
+visible,agent,matplotlib__matplotlib,"[""-A"", ""-E""]",1
+visible,agent,matplotlib__matplotlib,"[""-i"", ""-v""]",1
+visible,agent,matplotlib__matplotlib,"[""-l"", ""-n"", ""-r""]",1
+visible,agent,matplotlib__matplotlib,"[""-v""]",1
+visible,agent,mwaskom__seaborn,"[""-n""]",16
+visible,agent,mwaskom__seaborn,"[""-n"", ""-r""]",7
+visible,agent,mwaskom__seaborn,"[""-i""]",2
+visible,agent,mwaskom__seaborn,"[""-c""]",1
+visible,agent,mwaskom__seaborn,"[""-v""]",1
+visible,agent,pallets__flask,"[""-n""]",7
+visible,agent,pallets__flask,"[""--include"", ""-n"", ""-r""]",1
+visible,agent,pallets__flask,"[""-i""]",1
+visible,agent,pallets__flask,"[""-n"", ""-r""]",1
+visible,agent,psf__requests,"[""-n""]",18
+visible,agent,psf__requests,"[""-n"", ""-r""]",16
+visible,agent,psf__requests,"[""-v""]",11
+visible,agent,psf__requests,"[""--include"", ""-n"", ""-r""]",4
+visible,agent,psf__requests,"[""-E""]",4
+visible,agent,psf__requests,"[""-i""]",4
+visible,agent,psf__requests,[],3
+visible,agent,psf__requests,"[""-A"", ""-n""]",2
+visible,agent,psf__requests,"[""-E"", ""-i""]",2
+visible,agent,psf__requests,"[""-A"", ""-B""]",1
+visible,agent,psf__requests,"[""-c""]",1
+visible,agent,pydata__xarray,"[""-n""]",22
+visible,agent,pydata__xarray,"[""-n"", ""-r""]",21
+visible,agent,pydata__xarray,"[""-v""]",10
+visible,agent,pydata__xarray,"[""--include"", ""-n"", ""-r""]",6
+visible,agent,pydata__xarray,[],2
+visible,agent,pydata__xarray,"[""-i""]",2
+visible,agent,pydata__xarray,"[""-A"", ""-n""]",1
+visible,agent,pydata__xarray,"[""-E""]",1
+visible,agent,pydata__xarray,"[""-c""]",1
+visible,agent,pydata__xarray,"[""-i"", ""-v""]",1
+visible,agent,pylint-dev__pylint,"[""-n""]",57
+visible,agent,pylint-dev__pylint,"[""-n"", ""-r""]",49
+visible,agent,pylint-dev__pylint,"[""-E""]",24
+visible,agent,pylint-dev__pylint,"[""-i""]",14
+visible,agent,pylint-dev__pylint,"[""--include"", ""-n"", ""-r""]",11
+visible,agent,pylint-dev__pylint,"[""-v""]",9
+visible,agent,pylint-dev__pylint,"[""-c""]",4
+visible,agent,pylint-dev__pylint,"[""-l"", ""-n"", ""-r""]",4
+visible,agent,pylint-dev__pylint,[],3
+visible,agent,pylint-dev__pylint,"[""-A""]",3
+visible,agent,pylint-dev__pylint,"[""-i"", ""-n""]",2
+visible,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+visible,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+visible,agent,pylint-dev__pylint,"[""-A"", ""-n""]",1
+visible,agent,pylint-dev__pylint,"[""-E"", ""-i""]",1
+visible,agent,pylint-dev__pylint,"[""-i"", ""-n"", ""-r""]",1
+visible,agent,pytest-dev__pytest,"[""-n""]",27
+visible,agent,pytest-dev__pytest,"[""-n"", ""-r""]",27
+visible,agent,pytest-dev__pytest,"[""-i""]",11
+visible,agent,pytest-dev__pytest,"[""-E""]",6
+visible,agent,pytest-dev__pytest,[],3
+visible,agent,pytest-dev__pytest,"[""-v""]",3
+visible,agent,pytest-dev__pytest,"[""-A""]",2
+visible,agent,pytest-dev__pytest,"[""-c""]",2
+visible,agent,pytest-dev__pytest,"[""--include"", ""-n"", ""-r""]",1
+visible,agent,pytest-dev__pytest,"[""-A"", ""-B"", ""-n""]",1
+visible,agent,pytest-dev__pytest,"[""-A"", ""-n""]",1
+visible,agent,pytest-dev__pytest,"[""-E"", ""-i""]",1
+visible,agent,pytest-dev__pytest,"[""-l"", ""-n"", ""-r""]",1
+visible,agent,pytest-dev__pytest,"[""-l"", ""-r""]",1
+visible,agent,scikit-learn__scikit-learn,"[""-n""]",45
+visible,agent,scikit-learn__scikit-learn,"[""-n"", ""-r""]",9
+visible,agent,scikit-learn__scikit-learn,"[""-E""]",8
+visible,agent,scikit-learn__scikit-learn,"[""-v""]",5
+visible,agent,scikit-learn__scikit-learn,[],3
+visible,agent,scikit-learn__scikit-learn,"[""-i""]",3
+visible,agent,scikit-learn__scikit-learn,"[""--include"", ""-l"", ""-r""]",1
+visible,agent,scikit-learn__scikit-learn,"[""--include"", ""-n"", ""-r""]",1
+visible,agent,scikit-learn__scikit-learn,"[""-B"", ""-i""]",1
+visible,agent,scikit-learn__scikit-learn,"[""-E"", ""-i""]",1
+visible,agent,scikit-learn__scikit-learn,"[""-i"", ""-v""]",1
+visible,agent,sphinx-doc__sphinx,"[""-n"", ""-r""]",85
+visible,agent,sphinx-doc__sphinx,"[""-n""]",57
+visible,agent,sphinx-doc__sphinx,"[""-i""]",53
+visible,agent,sphinx-doc__sphinx,"[""-o""]",49
+visible,agent,sphinx-doc__sphinx,[],17
+visible,agent,sphinx-doc__sphinx,"[""-v""]",9
+visible,agent,sphinx-doc__sphinx,"[""-A""]",7
+visible,agent,sphinx-doc__sphinx,"[""-l"", ""-n"", ""-r""]",6
+visible,agent,sphinx-doc__sphinx,"[""--include"", ""-n"", ""-r""]",4
+visible,agent,sphinx-doc__sphinx,"[""-E""]",4
+visible,agent,sphinx-doc__sphinx,"[""-E"", ""-i""]",4
+visible,agent,sphinx-doc__sphinx,"[""-c""]",4
+visible,agent,sphinx-doc__sphinx,"[""-i"", ""-n""]",2
+visible,agent,sphinx-doc__sphinx,"[""-i"", ""-n"", ""-r""]",2
+visible,agent,sphinx-doc__sphinx,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+visible,agent,sphinx-doc__sphinx,"[""-A"", ""-B""]",1
+visible,agent,sphinx-doc__sphinx,"[""-A"", ""-i""]",1
+visible,agent,sphinx-doc__sphinx,"[""-c"", ""-i""]",1
+visible,agent,sympy__sympy,"[""-n""]",38
+visible,agent,sympy__sympy,"[""-n"", ""-r""]",27
+visible,agent,sympy__sympy,"[""-v""]",26
+visible,agent,sympy__sympy,"[""-i""]",10
+visible,agent,sympy__sympy,"[""-E""]",5
+visible,agent,sympy__sympy,[],4
+visible,agent,sympy__sympy,"[""--include"", ""-n"", ""-r""]",4
+visible,agent,sympy__sympy,"[""-A""]",3
+visible,agent,sympy__sympy,"[""-A"", ""-n""]",3
+visible,agent,sympy__sympy,"[""-i"", ""-v""]",2
+visible,agent,sympy__sympy,"[""-A"", ""-B""]",1
+visible,agent,sympy__sympy,"[""-A"", ""-i""]",1
+visible,agent,sympy__sympy,"[""-B""]",1
+visible,agent,sympy__sympy,"[""-c""]",1
+visible,agent,sympy__sympy,"[""-i"", ""-n""]",1
+visible,agent,sympy__sympy,"[""-l"", ""-n"", ""-r""]",1
+visible,agent,ALL,"[""-n""]",415
+visible,agent,ALL,"[""-n"", ""-r""]",311
+visible,agent,ALL,"[""-i""]",140
+visible,agent,ALL,"[""-E""]",91
+visible,agent,ALL,"[""-v""]",86
+visible,agent,ALL,"[""-o""]",49
+visible,agent,ALL,[],44
+visible,agent,ALL,"[""--include"", ""-n"", ""-r""]",38
+visible,agent,ALL,"[""-A"", ""-n""]",33
+visible,agent,ALL,"[""-A""]",19
+visible,agent,ALL,"[""-c""]",17
+visible,agent,ALL,"[""-l"", ""-n"", ""-r""]",16
+visible,agent,ALL,"[""-E"", ""-i""]",12
+visible,agent,ALL,"[""-i"", ""-v""]",7
+visible,agent,ALL,"[""-A"", ""-B""]",6
+visible,agent,ALL,"[""-E"", ""-o""]",5
+visible,agent,ALL,"[""-i"", ""-n""]",5
+visible,agent,ALL,"[""-i"", ""-n"", ""-r""]",3
+visible,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r""]",2
+visible,agent,ALL,"[""--include"", ""-l"", ""-n"", ""-r""]",2
+visible,agent,ALL,"[""-A"", ""-i""]",2
+visible,agent,ALL,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+visible,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+visible,agent,ALL,"[""--include"", ""-l"", ""-r""]",1
+visible,agent,ALL,"[""-A"", ""-B"", ""-n""]",1
+visible,agent,ALL,"[""-A"", ""-E""]",1
+visible,agent,ALL,"[""-B""]",1
+visible,agent,ALL,"[""-B"", ""-i""]",1
+visible,agent,ALL,"[""-c"", ""-i""]",1
+visible,agent,ALL,"[""-l"", ""-r""]",1
+visible,script,GameServerManagers/LinuxGSM,[],616
+visible,script,GameServerManagers/LinuxGSM,"[""-v""]",91
+visible,script,GameServerManagers/LinuxGSM,"[""-E"", ""-q""]",18
+visible,script,GameServerManagers/LinuxGSM,"[""-q""]",12
+visible,script,GameServerManagers/LinuxGSM,"[""-m""]",10
+visible,script,GameServerManagers/LinuxGSM,"[""-E""]",9
+visible,script,GameServerManagers/LinuxGSM,"[""-e"", ""-o""]",8
+visible,script,GameServerManagers/LinuxGSM,"[""-E"", ""-o""]",6
+visible,script,GameServerManagers/LinuxGSM,"[""-P"", ""-o""]",5
+visible,script,GameServerManagers/LinuxGSM,"[""-a"", ""-w""]",5
+visible,script,GameServerManagers/LinuxGSM,"[""-o""]",3
+visible,script,GameServerManagers/LinuxGSM,"[""-P"", ""-q""]",2
+visible,script,GameServerManagers/LinuxGSM,"[""-A""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-E"", ""-c"", ""-x""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-E"", ""-i""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-E"", ""-v""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-F""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-F"", ""-q""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-c""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-c"", ""-i""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-c"", ""-v""]",1
+visible,script,GameServerManagers/LinuxGSM,"[""-i""]",1
+visible,script,RetroPie/RetroPie-Setup,"[""-q""]",46
+visible,script,RetroPie/RetroPie-Setup,[],23
+visible,script,RetroPie/RetroPie-Setup,"[""-P"", ""-o""]",11
+visible,script,RetroPie/RetroPie-Setup,"[""-E"", ""-o""]",8
+visible,script,RetroPie/RetroPie-Setup,"[""-m""]",4
+visible,script,RetroPie/RetroPie-Setup,"[""-F"", ""-l""]",2
+visible,script,RetroPie/RetroPie-Setup,"[""-o""]",2
+visible,script,RetroPie/RetroPie-Setup,"[""-E"", ""-m""]",1
+visible,script,RetroPie/RetroPie-Setup,"[""-P""]",1
+visible,script,RetroPie/RetroPie-Setup,"[""-P"", ""-i"", ""-o""]",1
+visible,script,RetroPie/RetroPie-Setup,"[""-e"", ""-e""]",1
+visible,script,RetroPie/RetroPie-Setup,"[""-e"", ""-l"", ""-r"", ""-w""]",1
+visible,script,RetroPie/RetroPie-Setup,"[""-l"", ""-r""]",1
+visible,script,RetroPie/RetroPie-Setup,"[""-v""]",1
+visible,script,dokku/dokku,[],29
+visible,script,dokku/dokku,"[""-q""]",13
+visible,script,dokku/dokku,"[""-E""]",6
+visible,script,dokku/dokku,"[""-E"", ""-i""]",4
+visible,script,dokku/dokku,"[""-e"", ""-q""]",4
+visible,script,dokku/dokku,"[""-F"", ""-q"", ""-x""]",2
+visible,script,dokku/dokku,"[""-c""]",2
+visible,script,dokku/dokku,"[""-A""]",1
+visible,script,dokku/dokku,"[""-E"", ""-q""]",1
+visible,script,dokku/dokku,"[""-E"", ""-v""]",1
+visible,script,dokku/dokku,"[""-e""]",1
+visible,script,openstack/devstack,[],156
+visible,script,openstack/devstack,"[""-q""]",16
+visible,script,openstack/devstack,"[""-v""]",8
+visible,script,openstack/devstack,"[""-E"", ""-o""]",3
+visible,script,openstack/devstack,"[""-F"", ""-a"", ""-m""]",3
+visible,script,openstack/devstack,"[""-c""]",3
+visible,script,openstack/devstack,"[""-e"", ""-e"", ""-o""]",3
+visible,script,openstack/devstack,"[""-P"", ""-o""]",2
+visible,script,openstack/devstack,"[""-e"", ""-e""]",2
+visible,script,openstack/devstack,"[""-E""]",1
+visible,script,openstack/devstack,"[""-F"", ""-o""]",1
+visible,script,openstack/devstack,"[""-G""]",1
+visible,script,openstack/devstack,"[""-P"", ""-h"", ""-i"", ""-o""]",1
+visible,script,openstack/devstack,"[""-e"", ""-e"", ""-e"", ""-o""]",1
+visible,script,openstack/devstack,"[""-e"", ""-o""]",1
+visible,script,openstack/devstack,"[""-h"", ""-i""]",1
+visible,script,openstack/devstack,"[""-h"", ""-r""]",1
+visible,script,openstack/devstack,"[""-q"", ""-w""]",1
+visible,script,rvm/rvm,[],11
+visible,script,rvm/rvm,"[""-E""]",2
+visible,script,rvm/rvm,"[""-F"", ""-q""]",2
+visible,script,rvm/rvm,"[""-v""]",2
+visible,script,rvm/rvm,"[""-E"", ""-o""]",1
+visible,script,rvm/rvm,"[""-e"", ""-h""]",1
+visible,script,ALL,[],835
+visible,script,ALL,"[""-v""]",102
+visible,script,ALL,"[""-q""]",87
+visible,script,ALL,"[""-E"", ""-q""]",19
+visible,script,ALL,"[""-E""]",18
+visible,script,ALL,"[""-E"", ""-o""]",18
+visible,script,ALL,"[""-P"", ""-o""]",18
+visible,script,ALL,"[""-m""]",14
+visible,script,ALL,"[""-e"", ""-o""]",9
+visible,script,ALL,"[""-c""]",6
+visible,script,ALL,"[""-E"", ""-i""]",5
+visible,script,ALL,"[""-a"", ""-w""]",5
+visible,script,ALL,"[""-o""]",5
+visible,script,ALL,"[""-e"", ""-q""]",4
+visible,script,ALL,"[""-F"", ""-a"", ""-m""]",3
+visible,script,ALL,"[""-F"", ""-q""]",3
+visible,script,ALL,"[""-e"", ""-e""]",3
+visible,script,ALL,"[""-e"", ""-e"", ""-o""]",3
+visible,script,ALL,"[""-A""]",2
+visible,script,ALL,"[""-E"", ""-v""]",2
+visible,script,ALL,"[""-F"", ""-l""]",2
+visible,script,ALL,"[""-F"", ""-q"", ""-x""]",2
+visible,script,ALL,"[""-P"", ""-q""]",2
+visible,script,ALL,"[""-E"", ""-c"", ""-x""]",1
+visible,script,ALL,"[""-E"", ""-m""]",1
+visible,script,ALL,"[""-F""]",1
+visible,script,ALL,"[""-F"", ""-o""]",1
+visible,script,ALL,"[""-G""]",1
+visible,script,ALL,"[""-P""]",1
+visible,script,ALL,"[""-P"", ""-h"", ""-i"", ""-o""]",1
+visible,script,ALL,"[""-P"", ""-i"", ""-o""]",1
+visible,script,ALL,"[""-c"", ""-i""]",1
+visible,script,ALL,"[""-c"", ""-v""]",1
+visible,script,ALL,"[""-e""]",1
+visible,script,ALL,"[""-e"", ""-e"", ""-e"", ""-o""]",1
+visible,script,ALL,"[""-e"", ""-h""]",1
+visible,script,ALL,"[""-e"", ""-l"", ""-r"", ""-w""]",1
+visible,script,ALL,"[""-h"", ""-i""]",1
+visible,script,ALL,"[""-h"", ""-r""]",1
+visible,script,ALL,"[""-i""]",1
+visible,script,ALL,"[""-l"", ""-r""]",1
+visible,script,ALL,"[""-q"", ""-w""]",1
+no_linuxgsm,agent,astropy__astropy,"[""-n"", ""-r""]",23
+no_linuxgsm,agent,astropy__astropy,"[""-n""]",21
+no_linuxgsm,agent,astropy__astropy,"[""-v""]",8
+no_linuxgsm,agent,astropy__astropy,"[""-i""]",7
+no_linuxgsm,agent,astropy__astropy,"[""-E""]",4
+no_linuxgsm,agent,astropy__astropy,[],3
+no_linuxgsm,agent,astropy__astropy,"[""--include"", ""-n"", ""-r""]",3
+no_linuxgsm,agent,astropy__astropy,"[""-A"", ""-n""]",2
+no_linuxgsm,agent,astropy__astropy,"[""-l"", ""-n"", ""-r""]",2
+no_linuxgsm,agent,astropy__astropy,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,astropy__astropy,"[""-A""]",1
+no_linuxgsm,agent,astropy__astropy,"[""-c""]",1
+no_linuxgsm,agent,astropy__astropy,"[""-i"", ""-v""]",1
+no_linuxgsm,agent,django__django,"[""-n""]",34
+no_linuxgsm,agent,django__django,"[""-E""]",19
+no_linuxgsm,agent,django__django,"[""-i""]",16
+no_linuxgsm,agent,django__django,"[""-n"", ""-r""]",15
+no_linuxgsm,agent,django__django,[],5
+no_linuxgsm,agent,django__django,"[""-E"", ""-o""]",5
+no_linuxgsm,agent,django__django,"[""-v""]",3
+no_linuxgsm,agent,django__django,"[""--include"", ""-n"", ""-r""]",2
+no_linuxgsm,agent,django__django,"[""-A""]",2
+no_linuxgsm,agent,django__django,"[""-A"", ""-B""]",2
+no_linuxgsm,agent,django__django,"[""-c""]",2
+no_linuxgsm,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+no_linuxgsm,agent,django__django,"[""-E"", ""-i""]",1
+no_linuxgsm,agent,django__django,"[""-i"", ""-v""]",1
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-n""]",72
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-A"", ""-n""]",23
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-n"", ""-r""]",22
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-i""]",17
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-E""]",16
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-E"", ""-i""]",2
+no_linuxgsm,agent,matplotlib__matplotlib,[],1
+no_linuxgsm,agent,matplotlib__matplotlib,"[""--include"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-A""]",1
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-A"", ""-B""]",1
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-A"", ""-E""]",1
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-i"", ""-v""]",1
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-l"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,matplotlib__matplotlib,"[""-v""]",1
+no_linuxgsm,agent,mwaskom__seaborn,"[""-n""]",16
+no_linuxgsm,agent,mwaskom__seaborn,"[""-n"", ""-r""]",7
+no_linuxgsm,agent,mwaskom__seaborn,"[""-i""]",2
+no_linuxgsm,agent,mwaskom__seaborn,"[""-c""]",1
+no_linuxgsm,agent,mwaskom__seaborn,"[""-v""]",1
+no_linuxgsm,agent,pallets__flask,"[""-n""]",7
+no_linuxgsm,agent,pallets__flask,"[""--include"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,pallets__flask,"[""-i""]",1
+no_linuxgsm,agent,pallets__flask,"[""-n"", ""-r""]",1
+no_linuxgsm,agent,psf__requests,"[""-n""]",18
+no_linuxgsm,agent,psf__requests,"[""-n"", ""-r""]",11
+no_linuxgsm,agent,psf__requests,"[""-v""]",11
+no_linuxgsm,agent,psf__requests,"[""--include"", ""-n"", ""-r""]",4
+no_linuxgsm,agent,psf__requests,"[""-E""]",4
+no_linuxgsm,agent,psf__requests,"[""-i""]",4
+no_linuxgsm,agent,psf__requests,[],3
+no_linuxgsm,agent,psf__requests,"[""-A"", ""-n""]",2
+no_linuxgsm,agent,psf__requests,"[""-E"", ""-i""]",2
+no_linuxgsm,agent,psf__requests,"[""-A"", ""-B""]",1
+no_linuxgsm,agent,psf__requests,"[""-c""]",1
+no_linuxgsm,agent,pydata__xarray,"[""-n""]",21
+no_linuxgsm,agent,pydata__xarray,"[""-n"", ""-r""]",17
+no_linuxgsm,agent,pydata__xarray,"[""-v""]",10
+no_linuxgsm,agent,pydata__xarray,"[""--include"", ""-n"", ""-r""]",6
+no_linuxgsm,agent,pydata__xarray,[],2
+no_linuxgsm,agent,pydata__xarray,"[""-i""]",2
+no_linuxgsm,agent,pydata__xarray,"[""-A"", ""-n""]",1
+no_linuxgsm,agent,pydata__xarray,"[""-E""]",1
+no_linuxgsm,agent,pydata__xarray,"[""-c""]",1
+no_linuxgsm,agent,pydata__xarray,"[""-i"", ""-v""]",1
+no_linuxgsm,agent,pylint-dev__pylint,"[""-n""]",55
+no_linuxgsm,agent,pylint-dev__pylint,"[""-n"", ""-r""]",41
+no_linuxgsm,agent,pylint-dev__pylint,"[""-E""]",24
+no_linuxgsm,agent,pylint-dev__pylint,"[""-i""]",14
+no_linuxgsm,agent,pylint-dev__pylint,"[""--include"", ""-n"", ""-r""]",11
+no_linuxgsm,agent,pylint-dev__pylint,"[""-v""]",9
+no_linuxgsm,agent,pylint-dev__pylint,"[""-c""]",4
+no_linuxgsm,agent,pylint-dev__pylint,"[""-l"", ""-n"", ""-r""]",4
+no_linuxgsm,agent,pylint-dev__pylint,[],3
+no_linuxgsm,agent,pylint-dev__pylint,"[""-A""]",3
+no_linuxgsm,agent,pylint-dev__pylint,"[""-i"", ""-n""]",2
+no_linuxgsm,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,pylint-dev__pylint,"[""-A"", ""-n""]",1
+no_linuxgsm,agent,pylint-dev__pylint,"[""-E"", ""-i""]",1
+no_linuxgsm,agent,pylint-dev__pylint,"[""-i"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,pytest-dev__pytest,"[""-n""]",26
+no_linuxgsm,agent,pytest-dev__pytest,"[""-n"", ""-r""]",24
+no_linuxgsm,agent,pytest-dev__pytest,"[""-i""]",11
+no_linuxgsm,agent,pytest-dev__pytest,"[""-E""]",6
+no_linuxgsm,agent,pytest-dev__pytest,[],3
+no_linuxgsm,agent,pytest-dev__pytest,"[""-v""]",3
+no_linuxgsm,agent,pytest-dev__pytest,"[""-A""]",2
+no_linuxgsm,agent,pytest-dev__pytest,"[""-c""]",2
+no_linuxgsm,agent,pytest-dev__pytest,"[""--include"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,pytest-dev__pytest,"[""-A"", ""-B"", ""-n""]",1
+no_linuxgsm,agent,pytest-dev__pytest,"[""-A"", ""-n""]",1
+no_linuxgsm,agent,pytest-dev__pytest,"[""-E"", ""-i""]",1
+no_linuxgsm,agent,pytest-dev__pytest,"[""-l"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,pytest-dev__pytest,"[""-l"", ""-r""]",1
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""-n""]",45
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""-E""]",8
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""-n"", ""-r""]",8
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""-v""]",5
+no_linuxgsm,agent,scikit-learn__scikit-learn,[],3
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""-i""]",3
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""--include"", ""-l"", ""-r""]",1
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""--include"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""-B"", ""-i""]",1
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""-E"", ""-i""]",1
+no_linuxgsm,agent,scikit-learn__scikit-learn,"[""-i"", ""-v""]",1
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-n"", ""-r""]",73
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-n""]",57
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-i""]",53
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-o""]",47
+no_linuxgsm,agent,sphinx-doc__sphinx,[],17
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-v""]",9
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-A""]",7
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-l"", ""-n"", ""-r""]",5
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""--include"", ""-n"", ""-r""]",4
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-E""]",4
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-E"", ""-i""]",4
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-c""]",4
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-i"", ""-n""]",2
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-i"", ""-n"", ""-r""]",2
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-A"", ""-B""]",1
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-A"", ""-i""]",1
+no_linuxgsm,agent,sphinx-doc__sphinx,"[""-c"", ""-i""]",1
+no_linuxgsm,agent,sympy__sympy,"[""-n""]",37
+no_linuxgsm,agent,sympy__sympy,"[""-v""]",26
+no_linuxgsm,agent,sympy__sympy,"[""-n"", ""-r""]",23
+no_linuxgsm,agent,sympy__sympy,"[""-i""]",10
+no_linuxgsm,agent,sympy__sympy,"[""-E""]",5
+no_linuxgsm,agent,sympy__sympy,[],4
+no_linuxgsm,agent,sympy__sympy,"[""--include"", ""-n"", ""-r""]",4
+no_linuxgsm,agent,sympy__sympy,"[""-A""]",3
+no_linuxgsm,agent,sympy__sympy,"[""-A"", ""-n""]",3
+no_linuxgsm,agent,sympy__sympy,"[""-i"", ""-v""]",2
+no_linuxgsm,agent,sympy__sympy,"[""-A"", ""-B""]",1
+no_linuxgsm,agent,sympy__sympy,"[""-A"", ""-i""]",1
+no_linuxgsm,agent,sympy__sympy,"[""-B""]",1
+no_linuxgsm,agent,sympy__sympy,"[""-c""]",1
+no_linuxgsm,agent,sympy__sympy,"[""-i"", ""-n""]",1
+no_linuxgsm,agent,sympy__sympy,"[""-l"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,ALL,"[""-n""]",409
+no_linuxgsm,agent,ALL,"[""-n"", ""-r""]",265
+no_linuxgsm,agent,ALL,"[""-i""]",140
+no_linuxgsm,agent,ALL,"[""-E""]",91
+no_linuxgsm,agent,ALL,"[""-v""]",86
+no_linuxgsm,agent,ALL,"[""-o""]",47
+no_linuxgsm,agent,ALL,[],44
+no_linuxgsm,agent,ALL,"[""--include"", ""-n"", ""-r""]",38
+no_linuxgsm,agent,ALL,"[""-A"", ""-n""]",33
+no_linuxgsm,agent,ALL,"[""-A""]",19
+no_linuxgsm,agent,ALL,"[""-c""]",17
+no_linuxgsm,agent,ALL,"[""-l"", ""-n"", ""-r""]",14
+no_linuxgsm,agent,ALL,"[""-E"", ""-i""]",12
+no_linuxgsm,agent,ALL,"[""-i"", ""-v""]",7
+no_linuxgsm,agent,ALL,"[""-A"", ""-B""]",6
+no_linuxgsm,agent,ALL,"[""-E"", ""-o""]",5
+no_linuxgsm,agent,ALL,"[""-i"", ""-n""]",5
+no_linuxgsm,agent,ALL,"[""-i"", ""-n"", ""-r""]",3
+no_linuxgsm,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r""]",2
+no_linuxgsm,agent,ALL,"[""--include"", ""-l"", ""-n"", ""-r""]",2
+no_linuxgsm,agent,ALL,"[""-A"", ""-i""]",2
+no_linuxgsm,agent,ALL,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+no_linuxgsm,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+no_linuxgsm,agent,ALL,"[""--include"", ""-l"", ""-r""]",1
+no_linuxgsm,agent,ALL,"[""-A"", ""-B"", ""-n""]",1
+no_linuxgsm,agent,ALL,"[""-A"", ""-E""]",1
+no_linuxgsm,agent,ALL,"[""-B""]",1
+no_linuxgsm,agent,ALL,"[""-B"", ""-i""]",1
+no_linuxgsm,agent,ALL,"[""-c"", ""-i""]",1
+no_linuxgsm,agent,ALL,"[""-l"", ""-r""]",1
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-q""]",22
+no_linuxgsm,script,RetroPie/RetroPie-Setup,[],14
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-P"", ""-o""]",9
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-E"", ""-o""]",8
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-m""]",4
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-o""]",2
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-E"", ""-m""]",1
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-P""]",1
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-P"", ""-i"", ""-o""]",1
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-e"", ""-e""]",1
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-l"", ""-r""]",1
+no_linuxgsm,script,RetroPie/RetroPie-Setup,"[""-v""]",1
+no_linuxgsm,script,dokku/dokku,[],19
+no_linuxgsm,script,dokku/dokku,"[""-q""]",9
+no_linuxgsm,script,dokku/dokku,"[""-E"", ""-i""]",4
+no_linuxgsm,script,dokku/dokku,"[""-E""]",3
+no_linuxgsm,script,dokku/dokku,"[""-e"", ""-q""]",3
+no_linuxgsm,script,dokku/dokku,"[""-c""]",2
+no_linuxgsm,script,dokku/dokku,"[""-A""]",1
+no_linuxgsm,script,dokku/dokku,"[""-e""]",1
+no_linuxgsm,script,openstack/devstack,[],140
+no_linuxgsm,script,openstack/devstack,"[""-q""]",11
+no_linuxgsm,script,openstack/devstack,"[""-v""]",5
+no_linuxgsm,script,openstack/devstack,"[""-E"", ""-o""]",3
+no_linuxgsm,script,openstack/devstack,"[""-P"", ""-o""]",2
+no_linuxgsm,script,openstack/devstack,"[""-c""]",2
+no_linuxgsm,script,openstack/devstack,"[""-e"", ""-e""]",2
+no_linuxgsm,script,openstack/devstack,"[""-E""]",1
+no_linuxgsm,script,openstack/devstack,"[""-q"", ""-w""]",1
+no_linuxgsm,script,rvm/rvm,[],5
+no_linuxgsm,script,rvm/rvm,"[""-E""]",2
+no_linuxgsm,script,rvm/rvm,"[""-v""]",2
+no_linuxgsm,script,rvm/rvm,"[""-E"", ""-o""]",1
+no_linuxgsm,script,rvm/rvm,"[""-e"", ""-h""]",1
+no_linuxgsm,script,ALL,[],178
+no_linuxgsm,script,ALL,"[""-q""]",42
+no_linuxgsm,script,ALL,"[""-E"", ""-o""]",12
+no_linuxgsm,script,ALL,"[""-P"", ""-o""]",11
+no_linuxgsm,script,ALL,"[""-v""]",8
+no_linuxgsm,script,ALL,"[""-E""]",6
+no_linuxgsm,script,ALL,"[""-E"", ""-i""]",4
+no_linuxgsm,script,ALL,"[""-c""]",4
+no_linuxgsm,script,ALL,"[""-m""]",4
+no_linuxgsm,script,ALL,"[""-e"", ""-e""]",3
+no_linuxgsm,script,ALL,"[""-e"", ""-q""]",3
+no_linuxgsm,script,ALL,"[""-o""]",2
+no_linuxgsm,script,ALL,"[""-A""]",1
+no_linuxgsm,script,ALL,"[""-E"", ""-m""]",1
+no_linuxgsm,script,ALL,"[""-P""]",1
+no_linuxgsm,script,ALL,"[""-P"", ""-i"", ""-o""]",1
+no_linuxgsm,script,ALL,"[""-e""]",1
+no_linuxgsm,script,ALL,"[""-e"", ""-h""]",1
+no_linuxgsm,script,ALL,"[""-l"", ""-r""]",1
+no_linuxgsm,script,ALL,"[""-q"", ""-w""]",1
+no_warnings,agent,astropy__astropy,"[""-n"", ""-r""]",23
+no_warnings,agent,astropy__astropy,"[""-n""]",21
+no_warnings,agent,astropy__astropy,"[""-v""]",8
+no_warnings,agent,astropy__astropy,"[""-i""]",7
+no_warnings,agent,astropy__astropy,"[""-E""]",4
+no_warnings,agent,astropy__astropy,[],3
+no_warnings,agent,astropy__astropy,"[""--include"", ""-n"", ""-r""]",3
+no_warnings,agent,astropy__astropy,"[""-A"", ""-n""]",2
+no_warnings,agent,astropy__astropy,"[""-l"", ""-n"", ""-r""]",2
+no_warnings,agent,astropy__astropy,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+no_warnings,agent,astropy__astropy,"[""-A""]",1
+no_warnings,agent,astropy__astropy,"[""-c""]",1
+no_warnings,agent,astropy__astropy,"[""-i"", ""-v""]",1
+no_warnings,agent,django__django,"[""-n""]",34
+no_warnings,agent,django__django,"[""-E""]",19
+no_warnings,agent,django__django,"[""-i""]",16
+no_warnings,agent,django__django,"[""-n"", ""-r""]",15
+no_warnings,agent,django__django,[],5
+no_warnings,agent,django__django,"[""-E"", ""-o""]",5
+no_warnings,agent,django__django,"[""-v""]",3
+no_warnings,agent,django__django,"[""--include"", ""-n"", ""-r""]",2
+no_warnings,agent,django__django,"[""-A""]",2
+no_warnings,agent,django__django,"[""-A"", ""-B""]",2
+no_warnings,agent,django__django,"[""-c""]",2
+no_warnings,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+no_warnings,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+no_warnings,agent,django__django,"[""-E"", ""-i""]",1
+no_warnings,agent,django__django,"[""-i"", ""-v""]",1
+no_warnings,agent,matplotlib__matplotlib,"[""-n""]",72
+no_warnings,agent,matplotlib__matplotlib,"[""-A"", ""-n""]",23
+no_warnings,agent,matplotlib__matplotlib,"[""-n"", ""-r""]",22
+no_warnings,agent,matplotlib__matplotlib,"[""-i""]",17
+no_warnings,agent,matplotlib__matplotlib,"[""-E""]",16
+no_warnings,agent,matplotlib__matplotlib,"[""-E"", ""-i""]",2
+no_warnings,agent,matplotlib__matplotlib,[],1
+no_warnings,agent,matplotlib__matplotlib,"[""--include"", ""-n"", ""-r""]",1
+no_warnings,agent,matplotlib__matplotlib,"[""-A""]",1
+no_warnings,agent,matplotlib__matplotlib,"[""-A"", ""-B""]",1
+no_warnings,agent,matplotlib__matplotlib,"[""-A"", ""-E""]",1
+no_warnings,agent,matplotlib__matplotlib,"[""-i"", ""-v""]",1
+no_warnings,agent,matplotlib__matplotlib,"[""-l"", ""-n"", ""-r""]",1
+no_warnings,agent,matplotlib__matplotlib,"[""-v""]",1
+no_warnings,agent,mwaskom__seaborn,"[""-n""]",16
+no_warnings,agent,mwaskom__seaborn,"[""-n"", ""-r""]",7
+no_warnings,agent,mwaskom__seaborn,"[""-i""]",2
+no_warnings,agent,mwaskom__seaborn,"[""-c""]",1
+no_warnings,agent,mwaskom__seaborn,"[""-v""]",1
+no_warnings,agent,pallets__flask,"[""-n""]",7
+no_warnings,agent,pallets__flask,"[""--include"", ""-n"", ""-r""]",1
+no_warnings,agent,pallets__flask,"[""-i""]",1
+no_warnings,agent,pallets__flask,"[""-n"", ""-r""]",1
+no_warnings,agent,psf__requests,"[""-n""]",18
+no_warnings,agent,psf__requests,"[""-n"", ""-r""]",11
+no_warnings,agent,psf__requests,"[""-v""]",11
+no_warnings,agent,psf__requests,"[""--include"", ""-n"", ""-r""]",4
+no_warnings,agent,psf__requests,"[""-E""]",4
+no_warnings,agent,psf__requests,"[""-i""]",4
+no_warnings,agent,psf__requests,[],3
+no_warnings,agent,psf__requests,"[""-A"", ""-n""]",2
+no_warnings,agent,psf__requests,"[""-E"", ""-i""]",2
+no_warnings,agent,psf__requests,"[""-A"", ""-B""]",1
+no_warnings,agent,psf__requests,"[""-c""]",1
+no_warnings,agent,pydata__xarray,"[""-n""]",21
+no_warnings,agent,pydata__xarray,"[""-n"", ""-r""]",17
+no_warnings,agent,pydata__xarray,"[""-v""]",10
+no_warnings,agent,pydata__xarray,"[""--include"", ""-n"", ""-r""]",6
+no_warnings,agent,pydata__xarray,[],2
+no_warnings,agent,pydata__xarray,"[""-i""]",2
+no_warnings,agent,pydata__xarray,"[""-A"", ""-n""]",1
+no_warnings,agent,pydata__xarray,"[""-E""]",1
+no_warnings,agent,pydata__xarray,"[""-c""]",1
+no_warnings,agent,pydata__xarray,"[""-i"", ""-v""]",1
+no_warnings,agent,pylint-dev__pylint,"[""-n""]",55
+no_warnings,agent,pylint-dev__pylint,"[""-n"", ""-r""]",41
+no_warnings,agent,pylint-dev__pylint,"[""-E""]",24
+no_warnings,agent,pylint-dev__pylint,"[""-i""]",14
+no_warnings,agent,pylint-dev__pylint,"[""--include"", ""-n"", ""-r""]",11
+no_warnings,agent,pylint-dev__pylint,"[""-v""]",9
+no_warnings,agent,pylint-dev__pylint,"[""-c""]",4
+no_warnings,agent,pylint-dev__pylint,"[""-l"", ""-n"", ""-r""]",4
+no_warnings,agent,pylint-dev__pylint,[],3
+no_warnings,agent,pylint-dev__pylint,"[""-A""]",3
+no_warnings,agent,pylint-dev__pylint,"[""-i"", ""-n""]",2
+no_warnings,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+no_warnings,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+no_warnings,agent,pylint-dev__pylint,"[""-A"", ""-n""]",1
+no_warnings,agent,pylint-dev__pylint,"[""-E"", ""-i""]",1
+no_warnings,agent,pylint-dev__pylint,"[""-i"", ""-n"", ""-r""]",1
+no_warnings,agent,pytest-dev__pytest,"[""-n""]",26
+no_warnings,agent,pytest-dev__pytest,"[""-n"", ""-r""]",24
+no_warnings,agent,pytest-dev__pytest,"[""-i""]",11
+no_warnings,agent,pytest-dev__pytest,"[""-E""]",6
+no_warnings,agent,pytest-dev__pytest,[],3
+no_warnings,agent,pytest-dev__pytest,"[""-v""]",3
+no_warnings,agent,pytest-dev__pytest,"[""-A""]",2
+no_warnings,agent,pytest-dev__pytest,"[""-c""]",2
+no_warnings,agent,pytest-dev__pytest,"[""--include"", ""-n"", ""-r""]",1
+no_warnings,agent,pytest-dev__pytest,"[""-A"", ""-B"", ""-n""]",1
+no_warnings,agent,pytest-dev__pytest,"[""-A"", ""-n""]",1
+no_warnings,agent,pytest-dev__pytest,"[""-E"", ""-i""]",1
+no_warnings,agent,pytest-dev__pytest,"[""-l"", ""-n"", ""-r""]",1
+no_warnings,agent,pytest-dev__pytest,"[""-l"", ""-r""]",1
+no_warnings,agent,scikit-learn__scikit-learn,"[""-n""]",45
+no_warnings,agent,scikit-learn__scikit-learn,"[""-E""]",8
+no_warnings,agent,scikit-learn__scikit-learn,"[""-n"", ""-r""]",8
+no_warnings,agent,scikit-learn__scikit-learn,"[""-v""]",5
+no_warnings,agent,scikit-learn__scikit-learn,[],3
+no_warnings,agent,scikit-learn__scikit-learn,"[""-i""]",3
+no_warnings,agent,scikit-learn__scikit-learn,"[""--include"", ""-l"", ""-r""]",1
+no_warnings,agent,scikit-learn__scikit-learn,"[""--include"", ""-n"", ""-r""]",1
+no_warnings,agent,scikit-learn__scikit-learn,"[""-B"", ""-i""]",1
+no_warnings,agent,scikit-learn__scikit-learn,"[""-E"", ""-i""]",1
+no_warnings,agent,scikit-learn__scikit-learn,"[""-i"", ""-v""]",1
+no_warnings,agent,sphinx-doc__sphinx,"[""-n"", ""-r""]",73
+no_warnings,agent,sphinx-doc__sphinx,"[""-n""]",57
+no_warnings,agent,sphinx-doc__sphinx,"[""-i""]",53
+no_warnings,agent,sphinx-doc__sphinx,"[""-o""]",47
+no_warnings,agent,sphinx-doc__sphinx,[],17
+no_warnings,agent,sphinx-doc__sphinx,"[""-v""]",9
+no_warnings,agent,sphinx-doc__sphinx,"[""-A""]",7
+no_warnings,agent,sphinx-doc__sphinx,"[""-l"", ""-n"", ""-r""]",5
+no_warnings,agent,sphinx-doc__sphinx,"[""--include"", ""-n"", ""-r""]",4
+no_warnings,agent,sphinx-doc__sphinx,"[""-E""]",4
+no_warnings,agent,sphinx-doc__sphinx,"[""-E"", ""-i""]",4
+no_warnings,agent,sphinx-doc__sphinx,"[""-c""]",4
+no_warnings,agent,sphinx-doc__sphinx,"[""-i"", ""-n""]",2
+no_warnings,agent,sphinx-doc__sphinx,"[""-i"", ""-n"", ""-r""]",2
+no_warnings,agent,sphinx-doc__sphinx,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+no_warnings,agent,sphinx-doc__sphinx,"[""-A"", ""-B""]",1
+no_warnings,agent,sphinx-doc__sphinx,"[""-A"", ""-i""]",1
+no_warnings,agent,sphinx-doc__sphinx,"[""-c"", ""-i""]",1
+no_warnings,agent,sympy__sympy,"[""-n""]",37
+no_warnings,agent,sympy__sympy,"[""-v""]",26
+no_warnings,agent,sympy__sympy,"[""-n"", ""-r""]",23
+no_warnings,agent,sympy__sympy,"[""-i""]",10
+no_warnings,agent,sympy__sympy,"[""-E""]",5
+no_warnings,agent,sympy__sympy,[],4
+no_warnings,agent,sympy__sympy,"[""--include"", ""-n"", ""-r""]",4
+no_warnings,agent,sympy__sympy,"[""-A""]",3
+no_warnings,agent,sympy__sympy,"[""-A"", ""-n""]",3
+no_warnings,agent,sympy__sympy,"[""-i"", ""-v""]",2
+no_warnings,agent,sympy__sympy,"[""-A"", ""-B""]",1
+no_warnings,agent,sympy__sympy,"[""-A"", ""-i""]",1
+no_warnings,agent,sympy__sympy,"[""-B""]",1
+no_warnings,agent,sympy__sympy,"[""-c""]",1
+no_warnings,agent,sympy__sympy,"[""-i"", ""-n""]",1
+no_warnings,agent,sympy__sympy,"[""-l"", ""-n"", ""-r""]",1
+no_warnings,agent,ALL,"[""-n""]",409
+no_warnings,agent,ALL,"[""-n"", ""-r""]",265
+no_warnings,agent,ALL,"[""-i""]",140
+no_warnings,agent,ALL,"[""-E""]",91
+no_warnings,agent,ALL,"[""-v""]",86
+no_warnings,agent,ALL,"[""-o""]",47
+no_warnings,agent,ALL,[],44
+no_warnings,agent,ALL,"[""--include"", ""-n"", ""-r""]",38
+no_warnings,agent,ALL,"[""-A"", ""-n""]",33
+no_warnings,agent,ALL,"[""-A""]",19
+no_warnings,agent,ALL,"[""-c""]",17
+no_warnings,agent,ALL,"[""-l"", ""-n"", ""-r""]",14
+no_warnings,agent,ALL,"[""-E"", ""-i""]",12
+no_warnings,agent,ALL,"[""-i"", ""-v""]",7
+no_warnings,agent,ALL,"[""-A"", ""-B""]",6
+no_warnings,agent,ALL,"[""-E"", ""-o""]",5
+no_warnings,agent,ALL,"[""-i"", ""-n""]",5
+no_warnings,agent,ALL,"[""-i"", ""-n"", ""-r""]",3
+no_warnings,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r""]",2
+no_warnings,agent,ALL,"[""--include"", ""-l"", ""-n"", ""-r""]",2
+no_warnings,agent,ALL,"[""-A"", ""-i""]",2
+no_warnings,agent,ALL,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+no_warnings,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+no_warnings,agent,ALL,"[""--include"", ""-l"", ""-r""]",1
+no_warnings,agent,ALL,"[""-A"", ""-B"", ""-n""]",1
+no_warnings,agent,ALL,"[""-A"", ""-E""]",1
+no_warnings,agent,ALL,"[""-B""]",1
+no_warnings,agent,ALL,"[""-B"", ""-i""]",1
+no_warnings,agent,ALL,"[""-c"", ""-i""]",1
+no_warnings,agent,ALL,"[""-l"", ""-r""]",1
+no_warnings,script,GameServerManagers/LinuxGSM,[],122
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-v""]",90
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-e"", ""-o""]",8
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-E"", ""-o""]",6
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-P"", ""-o""]",3
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-o""]",3
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-P"", ""-q""]",2
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-m""]",2
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-E""]",1
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-E"", ""-c"", ""-x""]",1
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-E"", ""-i""]",1
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-E"", ""-q""]",1
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-E"", ""-v""]",1
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-F""]",1
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-c"", ""-v""]",1
+no_warnings,script,GameServerManagers/LinuxGSM,"[""-q""]",1
+no_warnings,script,RetroPie/RetroPie-Setup,"[""-q""]",20
+no_warnings,script,RetroPie/RetroPie-Setup,[],9
+no_warnings,script,RetroPie/RetroPie-Setup,"[""-P"", ""-o""]",6
+no_warnings,script,RetroPie/RetroPie-Setup,"[""-m""]",4
+no_warnings,script,RetroPie/RetroPie-Setup,"[""-E"", ""-o""]",2
+no_warnings,script,RetroPie/RetroPie-Setup,"[""-e"", ""-e""]",1
+no_warnings,script,RetroPie/RetroPie-Setup,"[""-l"", ""-r""]",1
+no_warnings,script,RetroPie/RetroPie-Setup,"[""-o""]",1
+no_warnings,script,RetroPie/RetroPie-Setup,"[""-v""]",1
+no_warnings,script,dokku/dokku,[],18
+no_warnings,script,dokku/dokku,"[""-q""]",9
+no_warnings,script,dokku/dokku,"[""-E"", ""-i""]",4
+no_warnings,script,dokku/dokku,"[""-E""]",3
+no_warnings,script,dokku/dokku,"[""-e"", ""-q""]",3
+no_warnings,script,dokku/dokku,"[""-c""]",2
+no_warnings,script,dokku/dokku,"[""-A""]",1
+no_warnings,script,dokku/dokku,"[""-e""]",1
+no_warnings,script,openstack/devstack,[],136
+no_warnings,script,openstack/devstack,"[""-q""]",11
+no_warnings,script,openstack/devstack,"[""-v""]",5
+no_warnings,script,openstack/devstack,"[""-E"", ""-o""]",3
+no_warnings,script,openstack/devstack,"[""-c""]",2
+no_warnings,script,openstack/devstack,"[""-e"", ""-e""]",2
+no_warnings,script,openstack/devstack,"[""-E""]",1
+no_warnings,script,openstack/devstack,"[""-q"", ""-w""]",1
+no_warnings,script,rvm/rvm,[],4
+no_warnings,script,rvm/rvm,"[""-E""]",2
+no_warnings,script,rvm/rvm,"[""-v""]",2
+no_warnings,script,rvm/rvm,"[""-E"", ""-o""]",1
+no_warnings,script,rvm/rvm,"[""-e"", ""-h""]",1
+no_warnings,script,ALL,[],289
+no_warnings,script,ALL,"[""-v""]",98
+no_warnings,script,ALL,"[""-q""]",41
+no_warnings,script,ALL,"[""-E"", ""-o""]",12
+no_warnings,script,ALL,"[""-P"", ""-o""]",9
+no_warnings,script,ALL,"[""-e"", ""-o""]",8
+no_warnings,script,ALL,"[""-E""]",7
+no_warnings,script,ALL,"[""-m""]",6
+no_warnings,script,ALL,"[""-E"", ""-i""]",5
+no_warnings,script,ALL,"[""-c""]",4
+no_warnings,script,ALL,"[""-o""]",4
+no_warnings,script,ALL,"[""-e"", ""-e""]",3
+no_warnings,script,ALL,"[""-e"", ""-q""]",3
+no_warnings,script,ALL,"[""-P"", ""-q""]",2
+no_warnings,script,ALL,"[""-A""]",1
+no_warnings,script,ALL,"[""-E"", ""-c"", ""-x""]",1
+no_warnings,script,ALL,"[""-E"", ""-q""]",1
+no_warnings,script,ALL,"[""-E"", ""-v""]",1
+no_warnings,script,ALL,"[""-F""]",1
+no_warnings,script,ALL,"[""-c"", ""-v""]",1
+no_warnings,script,ALL,"[""-e""]",1
+no_warnings,script,ALL,"[""-e"", ""-h""]",1
+no_warnings,script,ALL,"[""-l"", ""-r""]",1
+no_warnings,script,ALL,"[""-q"", ""-w""]",1
+distinct,agent,astropy__astropy,"[""-n"", ""-r""]",23
+distinct,agent,astropy__astropy,"[""-n""]",21
+distinct,agent,astropy__astropy,"[""-v""]",8
+distinct,agent,astropy__astropy,"[""-i""]",7
+distinct,agent,astropy__astropy,"[""-E""]",4
+distinct,agent,astropy__astropy,[],3
+distinct,agent,astropy__astropy,"[""--include"", ""-n"", ""-r""]",3
+distinct,agent,astropy__astropy,"[""-A"", ""-n""]",2
+distinct,agent,astropy__astropy,"[""-l"", ""-n"", ""-r""]",2
+distinct,agent,astropy__astropy,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+distinct,agent,astropy__astropy,"[""-A""]",1
+distinct,agent,astropy__astropy,"[""-c""]",1
+distinct,agent,astropy__astropy,"[""-i"", ""-v""]",1
+distinct,agent,django__django,"[""-n""]",34
+distinct,agent,django__django,"[""-E""]",19
+distinct,agent,django__django,"[""-i""]",16
+distinct,agent,django__django,"[""-n"", ""-r""]",15
+distinct,agent,django__django,[],5
+distinct,agent,django__django,"[""-E"", ""-o""]",5
+distinct,agent,django__django,"[""--include"", ""-n"", ""-r""]",4
+distinct,agent,django__django,"[""-v""]",3
+distinct,agent,django__django,"[""-A""]",2
+distinct,agent,django__django,"[""-A"", ""-B""]",2
+distinct,agent,django__django,"[""-c""]",2
+distinct,agent,django__django,"[""-E"", ""-i""]",1
+distinct,agent,django__django,"[""-i"", ""-v""]",1
+distinct,agent,matplotlib__matplotlib,"[""-n""]",72
+distinct,agent,matplotlib__matplotlib,"[""-A"", ""-n""]",23
+distinct,agent,matplotlib__matplotlib,"[""-n"", ""-r""]",22
+distinct,agent,matplotlib__matplotlib,"[""-i""]",17
+distinct,agent,matplotlib__matplotlib,"[""-E""]",16
+distinct,agent,matplotlib__matplotlib,"[""-E"", ""-i""]",2
+distinct,agent,matplotlib__matplotlib,[],1
+distinct,agent,matplotlib__matplotlib,"[""--include"", ""-n"", ""-r""]",1
+distinct,agent,matplotlib__matplotlib,"[""-A""]",1
+distinct,agent,matplotlib__matplotlib,"[""-A"", ""-B""]",1
+distinct,agent,matplotlib__matplotlib,"[""-A"", ""-E""]",1
+distinct,agent,matplotlib__matplotlib,"[""-i"", ""-v""]",1
+distinct,agent,matplotlib__matplotlib,"[""-l"", ""-n"", ""-r""]",1
+distinct,agent,matplotlib__matplotlib,"[""-v""]",1
+distinct,agent,mwaskom__seaborn,"[""-n""]",16
+distinct,agent,mwaskom__seaborn,"[""-n"", ""-r""]",7
+distinct,agent,mwaskom__seaborn,"[""-i""]",2
+distinct,agent,mwaskom__seaborn,"[""-c""]",1
+distinct,agent,mwaskom__seaborn,"[""-v""]",1
+distinct,agent,pallets__flask,"[""-n""]",7
+distinct,agent,pallets__flask,"[""--include"", ""-n"", ""-r""]",1
+distinct,agent,pallets__flask,"[""-i""]",1
+distinct,agent,pallets__flask,"[""-n"", ""-r""]",1
+distinct,agent,psf__requests,"[""-n""]",18
+distinct,agent,psf__requests,"[""-n"", ""-r""]",11
+distinct,agent,psf__requests,"[""-v""]",11
+distinct,agent,psf__requests,"[""--include"", ""-n"", ""-r""]",4
+distinct,agent,psf__requests,"[""-E""]",4
+distinct,agent,psf__requests,"[""-i""]",4
+distinct,agent,psf__requests,[],3
+distinct,agent,psf__requests,"[""-A"", ""-n""]",2
+distinct,agent,psf__requests,"[""-E"", ""-i""]",2
+distinct,agent,psf__requests,"[""-A"", ""-B""]",1
+distinct,agent,psf__requests,"[""-c""]",1
+distinct,agent,pydata__xarray,"[""-n""]",21
+distinct,agent,pydata__xarray,"[""-n"", ""-r""]",17
+distinct,agent,pydata__xarray,"[""-v""]",10
+distinct,agent,pydata__xarray,"[""--include"", ""-n"", ""-r""]",6
+distinct,agent,pydata__xarray,[],2
+distinct,agent,pydata__xarray,"[""-i""]",2
+distinct,agent,pydata__xarray,"[""-A"", ""-n""]",1
+distinct,agent,pydata__xarray,"[""-E""]",1
+distinct,agent,pydata__xarray,"[""-c""]",1
+distinct,agent,pydata__xarray,"[""-i"", ""-v""]",1
+distinct,agent,pylint-dev__pylint,"[""-n""]",55
+distinct,agent,pylint-dev__pylint,"[""-n"", ""-r""]",41
+distinct,agent,pylint-dev__pylint,"[""-E""]",24
+distinct,agent,pylint-dev__pylint,"[""-i""]",14
+distinct,agent,pylint-dev__pylint,"[""--include"", ""-n"", ""-r""]",12
+distinct,agent,pylint-dev__pylint,"[""-v""]",9
+distinct,agent,pylint-dev__pylint,"[""-c""]",4
+distinct,agent,pylint-dev__pylint,"[""-l"", ""-n"", ""-r""]",4
+distinct,agent,pylint-dev__pylint,[],3
+distinct,agent,pylint-dev__pylint,"[""-A""]",3
+distinct,agent,pylint-dev__pylint,"[""-i"", ""-n""]",2
+distinct,agent,pylint-dev__pylint,"[""--include"", ""-i"", ""-n"", ""-r""]",1
+distinct,agent,pylint-dev__pylint,"[""-A"", ""-n""]",1
+distinct,agent,pylint-dev__pylint,"[""-E"", ""-i""]",1
+distinct,agent,pylint-dev__pylint,"[""-i"", ""-n"", ""-r""]",1
+distinct,agent,pytest-dev__pytest,"[""-n""]",26
+distinct,agent,pytest-dev__pytest,"[""-n"", ""-r""]",24
+distinct,agent,pytest-dev__pytest,"[""-i""]",11
+distinct,agent,pytest-dev__pytest,"[""-E""]",6
+distinct,agent,pytest-dev__pytest,[],3
+distinct,agent,pytest-dev__pytest,"[""-v""]",3
+distinct,agent,pytest-dev__pytest,"[""-A""]",2
+distinct,agent,pytest-dev__pytest,"[""-c""]",2
+distinct,agent,pytest-dev__pytest,"[""--include"", ""-n"", ""-r""]",1
+distinct,agent,pytest-dev__pytest,"[""-A"", ""-B"", ""-n""]",1
+distinct,agent,pytest-dev__pytest,"[""-A"", ""-n""]",1
+distinct,agent,pytest-dev__pytest,"[""-E"", ""-i""]",1
+distinct,agent,pytest-dev__pytest,"[""-l"", ""-n"", ""-r""]",1
+distinct,agent,pytest-dev__pytest,"[""-l"", ""-r""]",1
+distinct,agent,scikit-learn__scikit-learn,"[""-n""]",45
+distinct,agent,scikit-learn__scikit-learn,"[""-E""]",8
+distinct,agent,scikit-learn__scikit-learn,"[""-n"", ""-r""]",8
+distinct,agent,scikit-learn__scikit-learn,"[""-v""]",5
+distinct,agent,scikit-learn__scikit-learn,[],3
+distinct,agent,scikit-learn__scikit-learn,"[""-i""]",3
+distinct,agent,scikit-learn__scikit-learn,"[""--include"", ""-l"", ""-r""]",1
+distinct,agent,scikit-learn__scikit-learn,"[""--include"", ""-n"", ""-r""]",1
+distinct,agent,scikit-learn__scikit-learn,"[""-B"", ""-i""]",1
+distinct,agent,scikit-learn__scikit-learn,"[""-E"", ""-i""]",1
+distinct,agent,scikit-learn__scikit-learn,"[""-i"", ""-v""]",1
+distinct,agent,sphinx-doc__sphinx,"[""-n"", ""-r""]",73
+distinct,agent,sphinx-doc__sphinx,"[""-n""]",57
+distinct,agent,sphinx-doc__sphinx,"[""-i""]",53
+distinct,agent,sphinx-doc__sphinx,"[""-o""]",47
+distinct,agent,sphinx-doc__sphinx,[],17
+distinct,agent,sphinx-doc__sphinx,"[""-v""]",9
+distinct,agent,sphinx-doc__sphinx,"[""-A""]",7
+distinct,agent,sphinx-doc__sphinx,"[""-l"", ""-n"", ""-r""]",5
+distinct,agent,sphinx-doc__sphinx,"[""--include"", ""-n"", ""-r""]",4
+distinct,agent,sphinx-doc__sphinx,"[""-E""]",4
+distinct,agent,sphinx-doc__sphinx,"[""-E"", ""-i""]",4
+distinct,agent,sphinx-doc__sphinx,"[""-c""]",4
+distinct,agent,sphinx-doc__sphinx,"[""-i"", ""-n""]",2
+distinct,agent,sphinx-doc__sphinx,"[""-i"", ""-n"", ""-r""]",2
+distinct,agent,sphinx-doc__sphinx,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+distinct,agent,sphinx-doc__sphinx,"[""-A"", ""-B""]",1
+distinct,agent,sphinx-doc__sphinx,"[""-A"", ""-i""]",1
+distinct,agent,sphinx-doc__sphinx,"[""-c"", ""-i""]",1
+distinct,agent,sympy__sympy,"[""-n""]",37
+distinct,agent,sympy__sympy,"[""-v""]",26
+distinct,agent,sympy__sympy,"[""-n"", ""-r""]",23
+distinct,agent,sympy__sympy,"[""-i""]",10
+distinct,agent,sympy__sympy,"[""-E""]",5
+distinct,agent,sympy__sympy,[],4
+distinct,agent,sympy__sympy,"[""--include"", ""-n"", ""-r""]",4
+distinct,agent,sympy__sympy,"[""-A""]",3
+distinct,agent,sympy__sympy,"[""-A"", ""-n""]",3
+distinct,agent,sympy__sympy,"[""-i"", ""-v""]",2
+distinct,agent,sympy__sympy,"[""-A"", ""-B""]",1
+distinct,agent,sympy__sympy,"[""-A"", ""-i""]",1
+distinct,agent,sympy__sympy,"[""-B""]",1
+distinct,agent,sympy__sympy,"[""-c""]",1
+distinct,agent,sympy__sympy,"[""-i"", ""-n""]",1
+distinct,agent,sympy__sympy,"[""-l"", ""-n"", ""-r""]",1
+distinct,agent,ALL,"[""-n""]",409
+distinct,agent,ALL,"[""-n"", ""-r""]",265
+distinct,agent,ALL,"[""-i""]",140
+distinct,agent,ALL,"[""-E""]",91
+distinct,agent,ALL,"[""-v""]",86
+distinct,agent,ALL,"[""-o""]",47
+distinct,agent,ALL,[],44
+distinct,agent,ALL,"[""--include"", ""-n"", ""-r""]",41
+distinct,agent,ALL,"[""-A"", ""-n""]",33
+distinct,agent,ALL,"[""-A""]",19
+distinct,agent,ALL,"[""-c""]",17
+distinct,agent,ALL,"[""-l"", ""-n"", ""-r""]",14
+distinct,agent,ALL,"[""-E"", ""-i""]",12
+distinct,agent,ALL,"[""-i"", ""-v""]",7
+distinct,agent,ALL,"[""-A"", ""-B""]",6
+distinct,agent,ALL,"[""-E"", ""-o""]",5
+distinct,agent,ALL,"[""-i"", ""-n""]",5
+distinct,agent,ALL,"[""-i"", ""-n"", ""-r""]",3
+distinct,agent,ALL,"[""--include"", ""-l"", ""-n"", ""-r""]",2
+distinct,agent,ALL,"[""-A"", ""-i""]",2
+distinct,agent,ALL,"[""--include"", ""-i"", ""-n"", ""-r""]",1
+distinct,agent,ALL,"[""--include"", ""-l"", ""-r""]",1
+distinct,agent,ALL,"[""-A"", ""-B"", ""-n""]",1
+distinct,agent,ALL,"[""-A"", ""-E""]",1
+distinct,agent,ALL,"[""-B""]",1
+distinct,agent,ALL,"[""-B"", ""-i""]",1
+distinct,agent,ALL,"[""-c"", ""-i""]",1
+distinct,agent,ALL,"[""-l"", ""-r""]",1
+distinct,script,GameServerManagers/LinuxGSM,[],122
+distinct,script,GameServerManagers/LinuxGSM,"[""-v""]",90
+distinct,script,GameServerManagers/LinuxGSM,"[""-e"", ""-o""]",8
+distinct,script,GameServerManagers/LinuxGSM,"[""-E"", ""-o""]",6
+distinct,script,GameServerManagers/LinuxGSM,"[""-P"", ""-o""]",3
+distinct,script,GameServerManagers/LinuxGSM,"[""-o""]",3
+distinct,script,GameServerManagers/LinuxGSM,"[""-P"", ""-q""]",2
+distinct,script,GameServerManagers/LinuxGSM,"[""-m""]",2
+distinct,script,GameServerManagers/LinuxGSM,"[""-E""]",1
+distinct,script,GameServerManagers/LinuxGSM,"[""-E"", ""-c"", ""-x""]",1
+distinct,script,GameServerManagers/LinuxGSM,"[""-E"", ""-i""]",1
+distinct,script,GameServerManagers/LinuxGSM,"[""-E"", ""-q""]",1
+distinct,script,GameServerManagers/LinuxGSM,"[""-E"", ""-v""]",1
+distinct,script,GameServerManagers/LinuxGSM,"[""-F""]",1
+distinct,script,GameServerManagers/LinuxGSM,"[""-c"", ""-v""]",1
+distinct,script,GameServerManagers/LinuxGSM,"[""-q""]",1
+distinct,script,RetroPie/RetroPie-Setup,"[""-q""]",22
+distinct,script,RetroPie/RetroPie-Setup,[],14
+distinct,script,RetroPie/RetroPie-Setup,"[""-P"", ""-o""]",9
+distinct,script,RetroPie/RetroPie-Setup,"[""-E"", ""-o""]",8
+distinct,script,RetroPie/RetroPie-Setup,"[""-m""]",4
+distinct,script,RetroPie/RetroPie-Setup,"[""-o""]",2
+distinct,script,RetroPie/RetroPie-Setup,"[""-E"", ""-m""]",1
+distinct,script,RetroPie/RetroPie-Setup,"[""-P""]",1
+distinct,script,RetroPie/RetroPie-Setup,"[""-P"", ""-i"", ""-o""]",1
+distinct,script,RetroPie/RetroPie-Setup,"[""-e""]",1
+distinct,script,RetroPie/RetroPie-Setup,"[""-l"", ""-r""]",1
+distinct,script,RetroPie/RetroPie-Setup,"[""-v""]",1
+distinct,script,dokku/dokku,[],19
+distinct,script,dokku/dokku,"[""-q""]",9
+distinct,script,dokku/dokku,"[""-E"", ""-i""]",4
+distinct,script,dokku/dokku,"[""-E""]",3
+distinct,script,dokku/dokku,"[""-e"", ""-q""]",3
+distinct,script,dokku/dokku,"[""-c""]",2
+distinct,script,dokku/dokku,"[""-A""]",1
+distinct,script,dokku/dokku,"[""-e""]",1
+distinct,script,openstack/devstack,[],140
+distinct,script,openstack/devstack,"[""-q""]",11
+distinct,script,openstack/devstack,"[""-v""]",5
+distinct,script,openstack/devstack,"[""-E"", ""-o""]",3
+distinct,script,openstack/devstack,"[""-P"", ""-o""]",2
+distinct,script,openstack/devstack,"[""-c""]",2
+distinct,script,openstack/devstack,"[""-e""]",2
+distinct,script,openstack/devstack,"[""-E""]",1
+distinct,script,openstack/devstack,"[""-q"", ""-w""]",1
+distinct,script,rvm/rvm,[],5
+distinct,script,rvm/rvm,"[""-E""]",2
+distinct,script,rvm/rvm,"[""-v""]",2
+distinct,script,rvm/rvm,"[""-E"", ""-o""]",1
+distinct,script,rvm/rvm,"[""-e"", ""-h""]",1
+distinct,script,ALL,[],300
+distinct,script,ALL,"[""-v""]",98
+distinct,script,ALL,"[""-q""]",43
+distinct,script,ALL,"[""-E"", ""-o""]",18
+distinct,script,ALL,"[""-P"", ""-o""]",14
+distinct,script,ALL,"[""-e"", ""-o""]",8
+distinct,script,ALL,"[""-E""]",7
+distinct,script,ALL,"[""-m""]",6
+distinct,script,ALL,"[""-E"", ""-i""]",5
+distinct,script,ALL,"[""-o""]",5
+distinct,script,ALL,"[""-c""]",4
+distinct,script,ALL,"[""-e""]",4
+distinct,script,ALL,"[""-e"", ""-q""]",3
+distinct,script,ALL,"[""-P"", ""-q""]",2
+distinct,script,ALL,"[""-A""]",1
+distinct,script,ALL,"[""-E"", ""-c"", ""-x""]",1
+distinct,script,ALL,"[""-E"", ""-m""]",1
+distinct,script,ALL,"[""-E"", ""-q""]",1
+distinct,script,ALL,"[""-E"", ""-v""]",1
+distinct,script,ALL,"[""-F""]",1
+distinct,script,ALL,"[""-P""]",1
+distinct,script,ALL,"[""-P"", ""-i"", ""-o""]",1
+distinct,script,ALL,"[""-c"", ""-v""]",1
+distinct,script,ALL,"[""-e"", ""-h""]",1
+distinct,script,ALL,"[""-l"", ""-r""]",1
+distinct,script,ALL,"[""-q"", ""-w""]",1
+budget_two,agent,astropy__astropy,"[""-n"", ""-r""]",23
+budget_two,agent,astropy__astropy,"[""-n""]",21
+budget_two,agent,astropy__astropy,"[""-v""]",8
+budget_two,agent,astropy__astropy,"[""-i""]",7
+budget_two,agent,astropy__astropy,"[""-E""]",4
+budget_two,agent,astropy__astropy,[],3
+budget_two,agent,astropy__astropy,"[""--include"", ""-n"", ""-r""]",3
+budget_two,agent,astropy__astropy,"[""-A"", ""-n""]",2
+budget_two,agent,astropy__astropy,"[""-l"", ""-n"", ""-r""]",2
+budget_two,agent,astropy__astropy,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+budget_two,agent,astropy__astropy,"[""-A""]",1
+budget_two,agent,astropy__astropy,"[""-c""]",1
+budget_two,agent,astropy__astropy,"[""-i"", ""-v""]",1
+budget_two,agent,django__django,"[""-n""]",34
+budget_two,agent,django__django,"[""-E""]",19
+budget_two,agent,django__django,"[""-i""]",16
+budget_two,agent,django__django,"[""-n"", ""-r""]",15
+budget_two,agent,django__django,[],5
+budget_two,agent,django__django,"[""-E"", ""-o""]",5
+budget_two,agent,django__django,"[""-v""]",3
+budget_two,agent,django__django,"[""--include"", ""-n"", ""-r""]",2
+budget_two,agent,django__django,"[""-A""]",2
+budget_two,agent,django__django,"[""-A"", ""-B""]",2
+budget_two,agent,django__django,"[""-c""]",2
+budget_two,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+budget_two,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+budget_two,agent,django__django,"[""-E"", ""-i""]",1
+budget_two,agent,django__django,"[""-i"", ""-v""]",1
+budget_two,agent,matplotlib__matplotlib,"[""-n""]",72
+budget_two,agent,matplotlib__matplotlib,"[""-A"", ""-n""]",23
+budget_two,agent,matplotlib__matplotlib,"[""-n"", ""-r""]",22
+budget_two,agent,matplotlib__matplotlib,"[""-i""]",17
+budget_two,agent,matplotlib__matplotlib,"[""-E""]",16
+budget_two,agent,matplotlib__matplotlib,"[""-E"", ""-i""]",2
+budget_two,agent,matplotlib__matplotlib,[],1
+budget_two,agent,matplotlib__matplotlib,"[""--include"", ""-n"", ""-r""]",1
+budget_two,agent,matplotlib__matplotlib,"[""-A""]",1
+budget_two,agent,matplotlib__matplotlib,"[""-A"", ""-B""]",1
+budget_two,agent,matplotlib__matplotlib,"[""-A"", ""-E""]",1
+budget_two,agent,matplotlib__matplotlib,"[""-i"", ""-v""]",1
+budget_two,agent,matplotlib__matplotlib,"[""-l"", ""-n"", ""-r""]",1
+budget_two,agent,matplotlib__matplotlib,"[""-v""]",1
+budget_two,agent,mwaskom__seaborn,"[""-n""]",16
+budget_two,agent,mwaskom__seaborn,"[""-n"", ""-r""]",7
+budget_two,agent,mwaskom__seaborn,"[""-i""]",2
+budget_two,agent,mwaskom__seaborn,"[""-c""]",1
+budget_two,agent,mwaskom__seaborn,"[""-v""]",1
+budget_two,agent,pallets__flask,"[""-n""]",7
+budget_two,agent,pallets__flask,"[""--include"", ""-n"", ""-r""]",1
+budget_two,agent,pallets__flask,"[""-i""]",1
+budget_two,agent,pallets__flask,"[""-n"", ""-r""]",1
+budget_two,agent,psf__requests,"[""-n""]",18
+budget_two,agent,psf__requests,"[""-n"", ""-r""]",11
+budget_two,agent,psf__requests,"[""-v""]",11
+budget_two,agent,psf__requests,"[""--include"", ""-n"", ""-r""]",4
+budget_two,agent,psf__requests,"[""-E""]",4
+budget_two,agent,psf__requests,"[""-i""]",4
+budget_two,agent,psf__requests,[],3
+budget_two,agent,psf__requests,"[""-A"", ""-n""]",2
+budget_two,agent,psf__requests,"[""-E"", ""-i""]",2
+budget_two,agent,psf__requests,"[""-A"", ""-B""]",1
+budget_two,agent,psf__requests,"[""-c""]",1
+budget_two,agent,pydata__xarray,"[""-n""]",21
+budget_two,agent,pydata__xarray,"[""-n"", ""-r""]",17
+budget_two,agent,pydata__xarray,"[""-v""]",10
+budget_two,agent,pydata__xarray,"[""--include"", ""-n"", ""-r""]",6
+budget_two,agent,pydata__xarray,[],2
+budget_two,agent,pydata__xarray,"[""-i""]",2
+budget_two,agent,pydata__xarray,"[""-A"", ""-n""]",1
+budget_two,agent,pydata__xarray,"[""-E""]",1
+budget_two,agent,pydata__xarray,"[""-c""]",1
+budget_two,agent,pydata__xarray,"[""-i"", ""-v""]",1
+budget_two,agent,pylint-dev__pylint,"[""-n""]",55
+budget_two,agent,pylint-dev__pylint,"[""-n"", ""-r""]",41
+budget_two,agent,pylint-dev__pylint,"[""-E""]",24
+budget_two,agent,pylint-dev__pylint,"[""-i""]",14
+budget_two,agent,pylint-dev__pylint,"[""--include"", ""-n"", ""-r""]",11
+budget_two,agent,pylint-dev__pylint,"[""-v""]",9
+budget_two,agent,pylint-dev__pylint,"[""-c""]",4
+budget_two,agent,pylint-dev__pylint,"[""-l"", ""-n"", ""-r""]",4
+budget_two,agent,pylint-dev__pylint,[],3
+budget_two,agent,pylint-dev__pylint,"[""-A""]",3
+budget_two,agent,pylint-dev__pylint,"[""-i"", ""-n""]",2
+budget_two,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+budget_two,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+budget_two,agent,pylint-dev__pylint,"[""-A"", ""-n""]",1
+budget_two,agent,pylint-dev__pylint,"[""-E"", ""-i""]",1
+budget_two,agent,pylint-dev__pylint,"[""-i"", ""-n"", ""-r""]",1
+budget_two,agent,pytest-dev__pytest,"[""-n""]",26
+budget_two,agent,pytest-dev__pytest,"[""-n"", ""-r""]",24
+budget_two,agent,pytest-dev__pytest,"[""-i""]",11
+budget_two,agent,pytest-dev__pytest,"[""-E""]",6
+budget_two,agent,pytest-dev__pytest,[],3
+budget_two,agent,pytest-dev__pytest,"[""-v""]",3
+budget_two,agent,pytest-dev__pytest,"[""-A""]",2
+budget_two,agent,pytest-dev__pytest,"[""-c""]",2
+budget_two,agent,pytest-dev__pytest,"[""--include"", ""-n"", ""-r""]",1
+budget_two,agent,pytest-dev__pytest,"[""-A"", ""-B"", ""-n""]",1
+budget_two,agent,pytest-dev__pytest,"[""-A"", ""-n""]",1
+budget_two,agent,pytest-dev__pytest,"[""-E"", ""-i""]",1
+budget_two,agent,pytest-dev__pytest,"[""-l"", ""-n"", ""-r""]",1
+budget_two,agent,pytest-dev__pytest,"[""-l"", ""-r""]",1
+budget_two,agent,scikit-learn__scikit-learn,"[""-n""]",45
+budget_two,agent,scikit-learn__scikit-learn,"[""-E""]",8
+budget_two,agent,scikit-learn__scikit-learn,"[""-n"", ""-r""]",8
+budget_two,agent,scikit-learn__scikit-learn,"[""-v""]",5
+budget_two,agent,scikit-learn__scikit-learn,[],3
+budget_two,agent,scikit-learn__scikit-learn,"[""-i""]",3
+budget_two,agent,scikit-learn__scikit-learn,"[""--include"", ""-l"", ""-r""]",1
+budget_two,agent,scikit-learn__scikit-learn,"[""--include"", ""-n"", ""-r""]",1
+budget_two,agent,scikit-learn__scikit-learn,"[""-B"", ""-i""]",1
+budget_two,agent,scikit-learn__scikit-learn,"[""-E"", ""-i""]",1
+budget_two,agent,scikit-learn__scikit-learn,"[""-i"", ""-v""]",1
+budget_two,agent,sphinx-doc__sphinx,"[""-n"", ""-r""]",73
+budget_two,agent,sphinx-doc__sphinx,"[""-n""]",57
+budget_two,agent,sphinx-doc__sphinx,"[""-i""]",53
+budget_two,agent,sphinx-doc__sphinx,"[""-o""]",47
+budget_two,agent,sphinx-doc__sphinx,[],17
+budget_two,agent,sphinx-doc__sphinx,"[""-v""]",9
+budget_two,agent,sphinx-doc__sphinx,"[""-A""]",7
+budget_two,agent,sphinx-doc__sphinx,"[""-l"", ""-n"", ""-r""]",5
+budget_two,agent,sphinx-doc__sphinx,"[""--include"", ""-n"", ""-r""]",4
+budget_two,agent,sphinx-doc__sphinx,"[""-E""]",4
+budget_two,agent,sphinx-doc__sphinx,"[""-E"", ""-i""]",4
+budget_two,agent,sphinx-doc__sphinx,"[""-c""]",4
+budget_two,agent,sphinx-doc__sphinx,"[""-i"", ""-n""]",2
+budget_two,agent,sphinx-doc__sphinx,"[""-i"", ""-n"", ""-r""]",2
+budget_two,agent,sphinx-doc__sphinx,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+budget_two,agent,sphinx-doc__sphinx,"[""-A"", ""-B""]",1
+budget_two,agent,sphinx-doc__sphinx,"[""-A"", ""-i""]",1
+budget_two,agent,sphinx-doc__sphinx,"[""-c"", ""-i""]",1
+budget_two,agent,sympy__sympy,"[""-n""]",37
+budget_two,agent,sympy__sympy,"[""-v""]",26
+budget_two,agent,sympy__sympy,"[""-n"", ""-r""]",23
+budget_two,agent,sympy__sympy,"[""-i""]",10
+budget_two,agent,sympy__sympy,"[""-E""]",5
+budget_two,agent,sympy__sympy,[],4
+budget_two,agent,sympy__sympy,"[""--include"", ""-n"", ""-r""]",4
+budget_two,agent,sympy__sympy,"[""-A""]",3
+budget_two,agent,sympy__sympy,"[""-A"", ""-n""]",3
+budget_two,agent,sympy__sympy,"[""-i"", ""-v""]",2
+budget_two,agent,sympy__sympy,"[""-A"", ""-B""]",1
+budget_two,agent,sympy__sympy,"[""-A"", ""-i""]",1
+budget_two,agent,sympy__sympy,"[""-B""]",1
+budget_two,agent,sympy__sympy,"[""-c""]",1
+budget_two,agent,sympy__sympy,"[""-i"", ""-n""]",1
+budget_two,agent,sympy__sympy,"[""-l"", ""-n"", ""-r""]",1
+budget_two,agent,ALL,"[""-n""]",409
+budget_two,agent,ALL,"[""-n"", ""-r""]",265
+budget_two,agent,ALL,"[""-i""]",140
+budget_two,agent,ALL,"[""-E""]",91
+budget_two,agent,ALL,"[""-v""]",86
+budget_two,agent,ALL,"[""-o""]",47
+budget_two,agent,ALL,[],44
+budget_two,agent,ALL,"[""--include"", ""-n"", ""-r""]",38
+budget_two,agent,ALL,"[""-A"", ""-n""]",33
+budget_two,agent,ALL,"[""-A""]",19
+budget_two,agent,ALL,"[""-c""]",17
+budget_two,agent,ALL,"[""-l"", ""-n"", ""-r""]",14
+budget_two,agent,ALL,"[""-E"", ""-i""]",12
+budget_two,agent,ALL,"[""-i"", ""-v""]",7
+budget_two,agent,ALL,"[""-A"", ""-B""]",6
+budget_two,agent,ALL,"[""-E"", ""-o""]",5
+budget_two,agent,ALL,"[""-i"", ""-n""]",5
+budget_two,agent,ALL,"[""-i"", ""-n"", ""-r""]",3
+budget_two,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r""]",2
+budget_two,agent,ALL,"[""--include"", ""-l"", ""-n"", ""-r""]",2
+budget_two,agent,ALL,"[""-A"", ""-i""]",2
+budget_two,agent,ALL,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+budget_two,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+budget_two,agent,ALL,"[""--include"", ""-l"", ""-r""]",1
+budget_two,agent,ALL,"[""-A"", ""-B"", ""-n""]",1
+budget_two,agent,ALL,"[""-A"", ""-E""]",1
+budget_two,agent,ALL,"[""-B""]",1
+budget_two,agent,ALL,"[""-B"", ""-i""]",1
+budget_two,agent,ALL,"[""-c"", ""-i""]",1
+budget_two,agent,ALL,"[""-l"", ""-r""]",1
+budget_two,script,GameServerManagers/LinuxGSM,[],122
+budget_two,script,GameServerManagers/LinuxGSM,"[""-v""]",90
+budget_two,script,GameServerManagers/LinuxGSM,"[""-e"", ""-o""]",8
+budget_two,script,GameServerManagers/LinuxGSM,"[""-E"", ""-o""]",6
+budget_two,script,GameServerManagers/LinuxGSM,"[""-P"", ""-o""]",3
+budget_two,script,GameServerManagers/LinuxGSM,"[""-o""]",3
+budget_two,script,GameServerManagers/LinuxGSM,"[""-P"", ""-q""]",2
+budget_two,script,GameServerManagers/LinuxGSM,"[""-m""]",2
+budget_two,script,GameServerManagers/LinuxGSM,"[""-E""]",1
+budget_two,script,GameServerManagers/LinuxGSM,"[""-E"", ""-c"", ""-x""]",1
+budget_two,script,GameServerManagers/LinuxGSM,"[""-E"", ""-i""]",1
+budget_two,script,GameServerManagers/LinuxGSM,"[""-E"", ""-q""]",1
+budget_two,script,GameServerManagers/LinuxGSM,"[""-E"", ""-v""]",1
+budget_two,script,GameServerManagers/LinuxGSM,"[""-F""]",1
+budget_two,script,GameServerManagers/LinuxGSM,"[""-c"", ""-v""]",1
+budget_two,script,GameServerManagers/LinuxGSM,"[""-q""]",1
+budget_two,script,RetroPie/RetroPie-Setup,"[""-q""]",22
+budget_two,script,RetroPie/RetroPie-Setup,[],14
+budget_two,script,RetroPie/RetroPie-Setup,"[""-P"", ""-o""]",9
+budget_two,script,RetroPie/RetroPie-Setup,"[""-E"", ""-o""]",8
+budget_two,script,RetroPie/RetroPie-Setup,"[""-m""]",4
+budget_two,script,RetroPie/RetroPie-Setup,"[""-o""]",2
+budget_two,script,RetroPie/RetroPie-Setup,"[""-E"", ""-m""]",1
+budget_two,script,RetroPie/RetroPie-Setup,"[""-P""]",1
+budget_two,script,RetroPie/RetroPie-Setup,"[""-P"", ""-i"", ""-o""]",1
+budget_two,script,RetroPie/RetroPie-Setup,"[""-e"", ""-e""]",1
+budget_two,script,RetroPie/RetroPie-Setup,"[""-l"", ""-r""]",1
+budget_two,script,RetroPie/RetroPie-Setup,"[""-v""]",1
+budget_two,script,dokku/dokku,[],19
+budget_two,script,dokku/dokku,"[""-q""]",9
+budget_two,script,dokku/dokku,"[""-E"", ""-i""]",4
+budget_two,script,dokku/dokku,"[""-E""]",3
+budget_two,script,dokku/dokku,"[""-e"", ""-q""]",3
+budget_two,script,dokku/dokku,"[""-c""]",2
+budget_two,script,dokku/dokku,"[""-A""]",1
+budget_two,script,dokku/dokku,"[""-e""]",1
+budget_two,script,openstack/devstack,[],140
+budget_two,script,openstack/devstack,"[""-q""]",11
+budget_two,script,openstack/devstack,"[""-v""]",5
+budget_two,script,openstack/devstack,"[""-E"", ""-o""]",3
+budget_two,script,openstack/devstack,"[""-P"", ""-o""]",2
+budget_two,script,openstack/devstack,"[""-c""]",2
+budget_two,script,openstack/devstack,"[""-e"", ""-e""]",2
+budget_two,script,openstack/devstack,"[""-E""]",1
+budget_two,script,openstack/devstack,"[""-q"", ""-w""]",1
+budget_two,script,rvm/rvm,[],5
+budget_two,script,rvm/rvm,"[""-E""]",2
+budget_two,script,rvm/rvm,"[""-v""]",2
+budget_two,script,rvm/rvm,"[""-E"", ""-o""]",1
+budget_two,script,rvm/rvm,"[""-e"", ""-h""]",1
+budget_two,script,ALL,[],300
+budget_two,script,ALL,"[""-v""]",98
+budget_two,script,ALL,"[""-q""]",43
+budget_two,script,ALL,"[""-E"", ""-o""]",18
+budget_two,script,ALL,"[""-P"", ""-o""]",14
+budget_two,script,ALL,"[""-e"", ""-o""]",8
+budget_two,script,ALL,"[""-E""]",7
+budget_two,script,ALL,"[""-m""]",6
+budget_two,script,ALL,"[""-E"", ""-i""]",5
+budget_two,script,ALL,"[""-o""]",5
+budget_two,script,ALL,"[""-c""]",4
+budget_two,script,ALL,"[""-e"", ""-e""]",3
+budget_two,script,ALL,"[""-e"", ""-q""]",3
+budget_two,script,ALL,"[""-P"", ""-q""]",2
+budget_two,script,ALL,"[""-A""]",1
+budget_two,script,ALL,"[""-E"", ""-c"", ""-x""]",1
+budget_two,script,ALL,"[""-E"", ""-m""]",1
+budget_two,script,ALL,"[""-E"", ""-q""]",1
+budget_two,script,ALL,"[""-E"", ""-v""]",1
+budget_two,script,ALL,"[""-F""]",1
+budget_two,script,ALL,"[""-P""]",1
+budget_two,script,ALL,"[""-P"", ""-i"", ""-o""]",1
+budget_two,script,ALL,"[""-c"", ""-v""]",1
+budget_two,script,ALL,"[""-e""]",1
+budget_two,script,ALL,"[""-e"", ""-h""]",1
+budget_two,script,ALL,"[""-l"", ""-r""]",1
+budget_two,script,ALL,"[""-q"", ""-w""]",1
+equal_budget,agent,astropy__astropy,"[""-n"", ""-r""]",23
+equal_budget,agent,astropy__astropy,"[""-n""]",21
+equal_budget,agent,astropy__astropy,"[""-v""]",8
+equal_budget,agent,astropy__astropy,"[""-i""]",7
+equal_budget,agent,astropy__astropy,"[""-E""]",4
+equal_budget,agent,astropy__astropy,[],3
+equal_budget,agent,astropy__astropy,"[""--include"", ""-n"", ""-r""]",3
+equal_budget,agent,astropy__astropy,"[""-A"", ""-n""]",2
+equal_budget,agent,astropy__astropy,"[""-l"", ""-n"", ""-r""]",2
+equal_budget,agent,astropy__astropy,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+equal_budget,agent,astropy__astropy,"[""-A""]",1
+equal_budget,agent,astropy__astropy,"[""-c""]",1
+equal_budget,agent,astropy__astropy,"[""-i"", ""-v""]",1
+equal_budget,agent,django__django,"[""-n""]",34
+equal_budget,agent,django__django,"[""-E""]",19
+equal_budget,agent,django__django,"[""-i""]",16
+equal_budget,agent,django__django,"[""-n"", ""-r""]",15
+equal_budget,agent,django__django,[],5
+equal_budget,agent,django__django,"[""-E"", ""-o""]",5
+equal_budget,agent,django__django,"[""-v""]",3
+equal_budget,agent,django__django,"[""--include"", ""-n"", ""-r""]",2
+equal_budget,agent,django__django,"[""-A""]",2
+equal_budget,agent,django__django,"[""-A"", ""-B""]",2
+equal_budget,agent,django__django,"[""-c""]",2
+equal_budget,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+equal_budget,agent,django__django,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+equal_budget,agent,django__django,"[""-E"", ""-i""]",1
+equal_budget,agent,django__django,"[""-i"", ""-v""]",1
+equal_budget,agent,matplotlib__matplotlib,"[""-n""]",72
+equal_budget,agent,matplotlib__matplotlib,"[""-A"", ""-n""]",23
+equal_budget,agent,matplotlib__matplotlib,"[""-n"", ""-r""]",22
+equal_budget,agent,matplotlib__matplotlib,"[""-i""]",17
+equal_budget,agent,matplotlib__matplotlib,"[""-E""]",16
+equal_budget,agent,matplotlib__matplotlib,"[""-E"", ""-i""]",2
+equal_budget,agent,matplotlib__matplotlib,[],1
+equal_budget,agent,matplotlib__matplotlib,"[""--include"", ""-n"", ""-r""]",1
+equal_budget,agent,matplotlib__matplotlib,"[""-A""]",1
+equal_budget,agent,matplotlib__matplotlib,"[""-A"", ""-B""]",1
+equal_budget,agent,matplotlib__matplotlib,"[""-A"", ""-E""]",1
+equal_budget,agent,matplotlib__matplotlib,"[""-i"", ""-v""]",1
+equal_budget,agent,matplotlib__matplotlib,"[""-l"", ""-n"", ""-r""]",1
+equal_budget,agent,matplotlib__matplotlib,"[""-v""]",1
+equal_budget,agent,mwaskom__seaborn,"[""-n""]",16
+equal_budget,agent,mwaskom__seaborn,"[""-n"", ""-r""]",7
+equal_budget,agent,mwaskom__seaborn,"[""-i""]",2
+equal_budget,agent,mwaskom__seaborn,"[""-c""]",1
+equal_budget,agent,mwaskom__seaborn,"[""-v""]",1
+equal_budget,agent,pallets__flask,"[""-n""]",7
+equal_budget,agent,pallets__flask,"[""--include"", ""-n"", ""-r""]",1
+equal_budget,agent,pallets__flask,"[""-i""]",1
+equal_budget,agent,pallets__flask,"[""-n"", ""-r""]",1
+equal_budget,agent,psf__requests,"[""-n""]",18
+equal_budget,agent,psf__requests,"[""-n"", ""-r""]",11
+equal_budget,agent,psf__requests,"[""-v""]",11
+equal_budget,agent,psf__requests,"[""--include"", ""-n"", ""-r""]",4
+equal_budget,agent,psf__requests,"[""-E""]",4
+equal_budget,agent,psf__requests,"[""-i""]",4
+equal_budget,agent,psf__requests,[],3
+equal_budget,agent,psf__requests,"[""-A"", ""-n""]",2
+equal_budget,agent,psf__requests,"[""-E"", ""-i""]",2
+equal_budget,agent,psf__requests,"[""-A"", ""-B""]",1
+equal_budget,agent,psf__requests,"[""-c""]",1
+equal_budget,agent,pydata__xarray,"[""-n""]",21
+equal_budget,agent,pydata__xarray,"[""-n"", ""-r""]",17
+equal_budget,agent,pydata__xarray,"[""-v""]",10
+equal_budget,agent,pydata__xarray,"[""--include"", ""-n"", ""-r""]",6
+equal_budget,agent,pydata__xarray,[],2
+equal_budget,agent,pydata__xarray,"[""-i""]",2
+equal_budget,agent,pydata__xarray,"[""-A"", ""-n""]",1
+equal_budget,agent,pydata__xarray,"[""-E""]",1
+equal_budget,agent,pydata__xarray,"[""-c""]",1
+equal_budget,agent,pydata__xarray,"[""-i"", ""-v""]",1
+equal_budget,agent,pylint-dev__pylint,"[""-n""]",55
+equal_budget,agent,pylint-dev__pylint,"[""-n"", ""-r""]",41
+equal_budget,agent,pylint-dev__pylint,"[""-E""]",24
+equal_budget,agent,pylint-dev__pylint,"[""-i""]",14
+equal_budget,agent,pylint-dev__pylint,"[""--include"", ""-n"", ""-r""]",11
+equal_budget,agent,pylint-dev__pylint,"[""-v""]",9
+equal_budget,agent,pylint-dev__pylint,"[""-c""]",4
+equal_budget,agent,pylint-dev__pylint,"[""-l"", ""-n"", ""-r""]",4
+equal_budget,agent,pylint-dev__pylint,[],3
+equal_budget,agent,pylint-dev__pylint,"[""-A""]",3
+equal_budget,agent,pylint-dev__pylint,"[""-i"", ""-n""]",2
+equal_budget,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+equal_budget,agent,pylint-dev__pylint,"[""--include"", ""--include"", ""-n"", ""-r""]",1
+equal_budget,agent,pylint-dev__pylint,"[""-A"", ""-n""]",1
+equal_budget,agent,pylint-dev__pylint,"[""-E"", ""-i""]",1
+equal_budget,agent,pylint-dev__pylint,"[""-i"", ""-n"", ""-r""]",1
+equal_budget,agent,pytest-dev__pytest,"[""-n""]",26
+equal_budget,agent,pytest-dev__pytest,"[""-n"", ""-r""]",24
+equal_budget,agent,pytest-dev__pytest,"[""-i""]",11
+equal_budget,agent,pytest-dev__pytest,"[""-E""]",6
+equal_budget,agent,pytest-dev__pytest,[],3
+equal_budget,agent,pytest-dev__pytest,"[""-v""]",3
+equal_budget,agent,pytest-dev__pytest,"[""-A""]",2
+equal_budget,agent,pytest-dev__pytest,"[""-c""]",2
+equal_budget,agent,pytest-dev__pytest,"[""--include"", ""-n"", ""-r""]",1
+equal_budget,agent,pytest-dev__pytest,"[""-A"", ""-B"", ""-n""]",1
+equal_budget,agent,pytest-dev__pytest,"[""-A"", ""-n""]",1
+equal_budget,agent,pytest-dev__pytest,"[""-E"", ""-i""]",1
+equal_budget,agent,pytest-dev__pytest,"[""-l"", ""-n"", ""-r""]",1
+equal_budget,agent,pytest-dev__pytest,"[""-l"", ""-r""]",1
+equal_budget,agent,scikit-learn__scikit-learn,"[""-n""]",45
+equal_budget,agent,scikit-learn__scikit-learn,"[""-E""]",8
+equal_budget,agent,scikit-learn__scikit-learn,"[""-n"", ""-r""]",8
+equal_budget,agent,scikit-learn__scikit-learn,"[""-v""]",5
+equal_budget,agent,scikit-learn__scikit-learn,[],3
+equal_budget,agent,scikit-learn__scikit-learn,"[""-i""]",3
+equal_budget,agent,scikit-learn__scikit-learn,"[""--include"", ""-l"", ""-r""]",1
+equal_budget,agent,scikit-learn__scikit-learn,"[""--include"", ""-n"", ""-r""]",1
+equal_budget,agent,scikit-learn__scikit-learn,"[""-B"", ""-i""]",1
+equal_budget,agent,scikit-learn__scikit-learn,"[""-E"", ""-i""]",1
+equal_budget,agent,scikit-learn__scikit-learn,"[""-i"", ""-v""]",1
+equal_budget,agent,sphinx-doc__sphinx,"[""-n"", ""-r""]",73
+equal_budget,agent,sphinx-doc__sphinx,"[""-n""]",57
+equal_budget,agent,sphinx-doc__sphinx,"[""-i""]",53
+equal_budget,agent,sphinx-doc__sphinx,"[""-o""]",47
+equal_budget,agent,sphinx-doc__sphinx,[],17
+equal_budget,agent,sphinx-doc__sphinx,"[""-v""]",9
+equal_budget,agent,sphinx-doc__sphinx,"[""-A""]",7
+equal_budget,agent,sphinx-doc__sphinx,"[""-l"", ""-n"", ""-r""]",5
+equal_budget,agent,sphinx-doc__sphinx,"[""--include"", ""-n"", ""-r""]",4
+equal_budget,agent,sphinx-doc__sphinx,"[""-E""]",4
+equal_budget,agent,sphinx-doc__sphinx,"[""-E"", ""-i""]",4
+equal_budget,agent,sphinx-doc__sphinx,"[""-c""]",4
+equal_budget,agent,sphinx-doc__sphinx,"[""-i"", ""-n""]",2
+equal_budget,agent,sphinx-doc__sphinx,"[""-i"", ""-n"", ""-r""]",2
+equal_budget,agent,sphinx-doc__sphinx,"[""--include"", ""-l"", ""-n"", ""-r""]",1
+equal_budget,agent,sphinx-doc__sphinx,"[""-A"", ""-B""]",1
+equal_budget,agent,sphinx-doc__sphinx,"[""-A"", ""-i""]",1
+equal_budget,agent,sphinx-doc__sphinx,"[""-c"", ""-i""]",1
+equal_budget,agent,sympy__sympy,"[""-n""]",37
+equal_budget,agent,sympy__sympy,"[""-v""]",26
+equal_budget,agent,sympy__sympy,"[""-n"", ""-r""]",23
+equal_budget,agent,sympy__sympy,"[""-i""]",10
+equal_budget,agent,sympy__sympy,"[""-E""]",5
+equal_budget,agent,sympy__sympy,[],4
+equal_budget,agent,sympy__sympy,"[""--include"", ""-n"", ""-r""]",4
+equal_budget,agent,sympy__sympy,"[""-A""]",3
+equal_budget,agent,sympy__sympy,"[""-A"", ""-n""]",3
+equal_budget,agent,sympy__sympy,"[""-i"", ""-v""]",2
+equal_budget,agent,sympy__sympy,"[""-A"", ""-B""]",1
+equal_budget,agent,sympy__sympy,"[""-A"", ""-i""]",1
+equal_budget,agent,sympy__sympy,"[""-B""]",1
+equal_budget,agent,sympy__sympy,"[""-c""]",1
+equal_budget,agent,sympy__sympy,"[""-i"", ""-n""]",1
+equal_budget,agent,sympy__sympy,"[""-l"", ""-n"", ""-r""]",1
+equal_budget,agent,ALL,"[""-n""]",409
+equal_budget,agent,ALL,"[""-n"", ""-r""]",265
+equal_budget,agent,ALL,"[""-i""]",140
+equal_budget,agent,ALL,"[""-E""]",91
+equal_budget,agent,ALL,"[""-v""]",86
+equal_budget,agent,ALL,"[""-o""]",47
+equal_budget,agent,ALL,[],44
+equal_budget,agent,ALL,"[""--include"", ""-n"", ""-r""]",38
+equal_budget,agent,ALL,"[""-A"", ""-n""]",33
+equal_budget,agent,ALL,"[""-A""]",19
+equal_budget,agent,ALL,"[""-c""]",17
+equal_budget,agent,ALL,"[""-l"", ""-n"", ""-r""]",14
+equal_budget,agent,ALL,"[""-E"", ""-i""]",12
+equal_budget,agent,ALL,"[""-i"", ""-v""]",7
+equal_budget,agent,ALL,"[""-A"", ""-B""]",6
+equal_budget,agent,ALL,"[""-E"", ""-o""]",5
+equal_budget,agent,ALL,"[""-i"", ""-n""]",5
+equal_budget,agent,ALL,"[""-i"", ""-n"", ""-r""]",3
+equal_budget,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r""]",2
+equal_budget,agent,ALL,"[""--include"", ""-l"", ""-n"", ""-r""]",2
+equal_budget,agent,ALL,"[""-A"", ""-i""]",2
+equal_budget,agent,ALL,"[""--include"", ""--include"", ""-i"", ""-n"", ""-r""]",1
+equal_budget,agent,ALL,"[""--include"", ""--include"", ""-n"", ""-r"", ""-r""]",1
+equal_budget,agent,ALL,"[""--include"", ""-l"", ""-r""]",1
+equal_budget,agent,ALL,"[""-A"", ""-B"", ""-n""]",1
+equal_budget,agent,ALL,"[""-A"", ""-E""]",1
+equal_budget,agent,ALL,"[""-B""]",1
+equal_budget,agent,ALL,"[""-B"", ""-i""]",1
+equal_budget,agent,ALL,"[""-c"", ""-i""]",1
+equal_budget,agent,ALL,"[""-l"", ""-r""]",1
+equal_budget,script,GameServerManagers/LinuxGSM,[],122
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-v""]",90
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-e"", ""-o""]",8
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-E"", ""-o""]",6
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-P"", ""-o""]",3
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-o""]",3
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-P"", ""-q""]",2
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-m""]",2
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-E""]",1
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-E"", ""-c"", ""-x""]",1
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-E"", ""-i""]",1
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-E"", ""-q""]",1
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-E"", ""-v""]",1
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-F""]",1
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-c"", ""-v""]",1
+equal_budget,script,GameServerManagers/LinuxGSM,"[""-q""]",1
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-q""]",22
+equal_budget,script,RetroPie/RetroPie-Setup,[],14
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-P"", ""-o""]",9
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-E"", ""-o""]",8
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-m""]",4
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-o""]",2
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-E"", ""-m""]",1
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-P""]",1
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-P"", ""-i"", ""-o""]",1
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-e"", ""-e""]",1
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-l"", ""-r""]",1
+equal_budget,script,RetroPie/RetroPie-Setup,"[""-v""]",1
+equal_budget,script,dokku/dokku,[],19
+equal_budget,script,dokku/dokku,"[""-q""]",9
+equal_budget,script,dokku/dokku,"[""-E"", ""-i""]",4
+equal_budget,script,dokku/dokku,"[""-E""]",3
+equal_budget,script,dokku/dokku,"[""-e"", ""-q""]",3
+equal_budget,script,dokku/dokku,"[""-c""]",2
+equal_budget,script,dokku/dokku,"[""-A""]",1
+equal_budget,script,dokku/dokku,"[""-e""]",1
+equal_budget,script,openstack/devstack,[],140
+equal_budget,script,openstack/devstack,"[""-q""]",11
+equal_budget,script,openstack/devstack,"[""-v""]",5
+equal_budget,script,openstack/devstack,"[""-E"", ""-o""]",3
+equal_budget,script,openstack/devstack,"[""-P"", ""-o""]",2
+equal_budget,script,openstack/devstack,"[""-c""]",2
+equal_budget,script,openstack/devstack,"[""-e"", ""-e""]",2
+equal_budget,script,openstack/devstack,"[""-E""]",1
+equal_budget,script,openstack/devstack,"[""-q"", ""-w""]",1
+equal_budget,script,rvm/rvm,[],5
+equal_budget,script,rvm/rvm,"[""-E""]",2
+equal_budget,script,rvm/rvm,"[""-v""]",2
+equal_budget,script,rvm/rvm,"[""-E"", ""-o""]",1
+equal_budget,script,rvm/rvm,"[""-e"", ""-h""]",1
+equal_budget,script,ALL,[],300
+equal_budget,script,ALL,"[""-v""]",98
+equal_budget,script,ALL,"[""-q""]",43
+equal_budget,script,ALL,"[""-E"", ""-o""]",18
+equal_budget,script,ALL,"[""-P"", ""-o""]",14
+equal_budget,script,ALL,"[""-e"", ""-o""]",8
+equal_budget,script,ALL,"[""-E""]",7
+equal_budget,script,ALL,"[""-m""]",6
+equal_budget,script,ALL,"[""-E"", ""-i""]",5
+equal_budget,script,ALL,"[""-o""]",5
+equal_budget,script,ALL,"[""-c""]",4
+equal_budget,script,ALL,"[""-e"", ""-e""]",3
+equal_budget,script,ALL,"[""-e"", ""-q""]",3
+equal_budget,script,ALL,"[""-P"", ""-q""]",2
+equal_budget,script,ALL,"[""-A""]",1
+equal_budget,script,ALL,"[""-E"", ""-c"", ""-x""]",1
+equal_budget,script,ALL,"[""-E"", ""-m""]",1
+equal_budget,script,ALL,"[""-E"", ""-q""]",1
+equal_budget,script,ALL,"[""-E"", ""-v""]",1
+equal_budget,script,ALL,"[""-F""]",1
+equal_budget,script,ALL,"[""-P""]",1
+equal_budget,script,ALL,"[""-P"", ""-i"", ""-o""]",1
+equal_budget,script,ALL,"[""-c"", ""-v""]",1
+equal_budget,script,ALL,"[""-e""]",1
+equal_budget,script,ALL,"[""-e"", ""-h""]",1
+equal_budget,script,ALL,"[""-l"", ""-r""]",1
+equal_budget,script,ALL,"[""-q"", ""-w""]",1

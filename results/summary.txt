@@ -1,0 +1,66 @@
+Agent tasks 100, repositories 12
+Percentages use retained calls and tasks with retained calls. NA = undefined.
+Selections are [option tuple, training frequency] pairs in folds.csv.
+
+[strict]
+agent retained 1256/1312, distinct 30, 3+ 63 (5.0159%)
+script retained 529/1186, distinct 27, 3+ 2 (0.3781%)
+two calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+four calls 1254/1256 (99.8408%), tasks 94/96 (97.9167%), recovery 61/61 (100.0000%)
+script calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+agent calls 1245/1256 (99.1242%), tasks 87/96 (90.6250%), recovery 52/61 (85.2459%)
+Tasks excluded 4
+
+[visible]
+agent retained 1312/1312, distinct 30, 3+ 65 (4.9543%)
+script retained 1186/1186, distinct 42, 3+ 13 (1.0961%)
+two calls 1247/1312 (95.0457%), tasks 63/96 (65.6250%), recovery 0/63 (0.0000%)
+four calls 1310/1312 (99.8476%), tasks 94/96 (97.9167%), recovery 63/63 (100.0000%)
+script calls 1247/1312 (95.0457%), tasks 63/96 (65.6250%), recovery 0/63 (0.0000%)
+agent calls 1301/1312 (99.1616%), tasks 87/96 (90.6250%), recovery 54/63 (85.7143%)
+Tasks excluded 4
+
+[no_linuxgsm]
+agent retained 1256/1312, distinct 30, 3+ 63 (5.0159%)
+script retained 285/391, distinct 20, 3+ 1 (0.3509%)
+two calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+four calls 1254/1256 (99.8408%), tasks 94/96 (97.9167%), recovery 61/61 (100.0000%)
+script calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+agent calls 1245/1256 (99.1242%), tasks 87/96 (90.6250%), recovery 52/61 (85.2459%)
+Tasks excluded 4
+
+[no_warnings]
+agent retained 1256/1312, distinct 30, 3+ 63 (5.0159%)
+script retained 501/1140, distinct 24, 3+ 1 (0.1996%)
+two calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+four calls 1254/1256 (99.8408%), tasks 94/96 (97.9167%), recovery 61/61 (100.0000%)
+script calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+agent calls 1245/1256 (99.1242%), tasks 87/96 (90.6250%), recovery 52/61 (85.2459%)
+Tasks excluded 4
+
+[distinct]
+agent retained 1256/1312, distinct 28, 3+ 63 (5.0159%)
+script retained 529/1186, distinct 26, 3+ 2 (0.3781%)
+two calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/63 (0.0000%)
+four calls 1256/1256 (100.0000%), tasks 96/96 (100.0000%), recovery 63/63 (100.0000%)
+script calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/63 (0.0000%)
+agent calls 1248/1256 (99.3631%), tasks 90/96 (93.7500%), recovery 55/63 (87.3016%)
+Tasks excluded 4
+
+[budget_two]
+agent retained 1256/1312, distinct 30, 3+ 63 (5.0159%)
+script retained 529/1186, distinct 27, 3+ 2 (0.3781%)
+two calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+four calls 1254/1256 (99.8408%), tasks 94/96 (97.9167%), recovery 61/61 (100.0000%)
+script calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+agent calls 1245/1256 (99.1242%), tasks 87/96 (90.6250%), recovery 52/61 (85.2459%)
+Tasks excluded 4
+
+[equal_budget]
+agent retained 1256/1312, distinct 30, 3+ 63 (5.0159%)
+script retained 529/1186, distinct 27, 3+ 2 (0.3781%)
+two calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+four calls 1254/1256 (99.8408%), tasks 94/96 (97.9167%), recovery 61/61 (100.0000%)
+script calls 1193/1256 (94.9841%), tasks 64/96 (66.6667%), recovery 0/61 (0.0000%)
+agent calls 1245/1256 (99.1242%), tasks 87/96 (90.6250%), recovery 52/61 (85.2459%)
+Tasks excluded 4
